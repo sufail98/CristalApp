@@ -1,0 +1,1013 @@
+{
+  "apps": {
+    "admission": "القبول",
+    "accounts": "الحسابات",
+    "fees": "الرسوم",
+    "exam": "الامتحانات"
+  },
+  "menus": {
+    "dashboard": "لوحة التحكم",
+    "students": "الطلاب",
+    "applications": "الطلبات",
+    "reports": "التقارير",
+    "ledger": "دفتر الأستاذ",
+    "vouchers": "السندات",
+    "collections": "التحصيلات",
+    "refunds": "المبالغ المستردة",
+    "schedule": "الجدول",
+    "results": "النتائج",
+    "admission": {
+      "master": "الأساسيات",
+      "section": "القسم",
+      "nationality": "الجنسية",
+      "place": "المكان",
+      "post": "الوظيفة",
+      "district": "المنطقة",
+      "state": "الولاية",
+      "religion": "الدين",
+      "caste": "الطائفة",
+      "category": "الفئة",
+      "standard": "المعيار",
+      "division": "القسم",
+      "madrassastandard": "المعيار المدرسي",
+      "madrassadivision": "قسم المدرسة",
+      "language": "اللغة",
+      "accyear": "السنة المالية",
+      "vehicletype": "نوع المركبة",
+      "subject": "الموضوع",
+      "vehicleregister": "سجل المركبات",
+      "routes": "المسارات",
+      "employee": "الموظف",
+      "busregister": "سجل الحافلات",
+      "currentstatus": "الحالة الحالية",
+      "studentattendance": "حضور الطلاب",
+      "studentadmission": "قبول الطلاب"
+
+    },
+    "studentsMenu": {
+      "all": "جميع الطلاب",
+      "new": "طالب جديد",
+      "transfer": "تحويل"
+    },
+    "frontoffice": {
+      "dashboard": "لوحة التحكم",
+      "visitors": "الزائرون",
+      "calls": "المكالمات",
+      "complaints": "الشكاوى",
+      "reports": "التقارير",
+      "visitorsReport": "تقرير الزائرين",
+      "complaintReport": "تقرير سجل الشكاوى",
+      "calllogReport": "تقرير سجل المكالمات",
+      "courierRegister": "سجل البريد السريع",
+      "courierReport": "تقرير سجل البريد السريع",
+      "appointments": "المواعيد",
+      "appointmentRegister": "سجل المواعيد",
+      "dailylog": "السجل اليومي"
+    },
+    "visitor": {
+      "modal": {
+        "add": "إضافة زائر",
+        "edit": "تعديل الزائر"
+      },
+      "form": {
+        "name": "اسم الزائر",
+        "phone": "رقم الهاتف",
+        "purpose": "الغرض",
+        "personToMeet": "الشخص المراد لقاؤه",
+        "address": "العنوان",
+        "idProof": "إثبات الهوية",
+        "inTime": "وقت الدخول",
+        "outTime": "وقت المغادرة",
+        "remarks": "ملاحظات",
+        "status": "نشط"
+      },
+      "toast": {
+        "added": "تم إضافة الزائر بنجاح",
+        "updated": "تم تحديث الزائر بنجاح",
+        "error": "فشل في حفظ البيانات"
+      }
+    },
+    "applicationsMenu": {
+      "pending": "قيد الانتظار",
+      "approved": "مقبول",
+      "rejected": "مرفوض"
+    }
+  },
+  "loginPage": {
+    "heading": "تسجيل الدخول",
+    "description": "مرحبًا بعودتك! يرجى إدخال بياناتك للوصول إلى حسابك.",
+    "usernamePlaceholder": "اسم المستخدم",
+    "passwordPlaceholder": "كلمة المرور",
+    "loginButton": "تسجيل الدخول",
+    "invalidCredentials": "اسم المستخدم أو كلمة المرور غير صحيحة."
+  },
+  "homePage": {
+    "heading": "الطلبات",
+    "description": "الوصول إلى جميع أدوات العمل في مكان واحد"
+  },
+  "sectionPage": {
+    "title": "القسم",
+    "toast": {
+      "added": "تمت إضافة القسم بنجاح",
+      "updated": "تم تحديث القسم بنجاح",
+      "deleted": "تم حذف القسم بنجاح"
+    },
+    "empty": "لا توجد أقسام",
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "هل تريد حذف هذا القسم؟"
+    },
+    "default": {
+      "sectionA": "القسم أ",
+      "sectionB": "القسم ب"
+    },
+    "list": {
+      "columns": {
+        "name": "اسم القسم",
+        "strength": "عدد الطلاب",
+        "status": "الحالة",
+        "branchId": "رقم الفرع",
+        "section": "القسم",
+        "prefix": "الرمز"
+      }
+    },
+    "modal": {
+      "add": "إضافة قسم",
+      "view": "عرض القسم",
+      "edit": "تعديل القسم"
+    },
+    "form": {
+      "name": "اسم القسم",
+      "strength": "عدد الطلاب",
+      "status": "الحالة",
+      "description": "الوصف",
+      "section": "القسم",
+      "prefix": "الرمز"
+    }
+  },
+  "nationalityPage": {
+    "title": "الجنسية",
+    "toast": {
+    "added": "تمت إضافة الجنسية بنجاح",
+    "updated": "تم تحديث الجنسية بنجاح"
+  },
+  "confirm": {
+    "title": "هل أنت متأكد؟",
+    "delete": "هل تريد حذف هذه الجنسية؟"
+  }
+},
+"postPage": {
+    "title": "الوظائف",
+    "empty": "لا توجد وظائف",
+
+    "table": {
+      "post": "الوظيفة",
+      "pinCode": "الرمز البريدي"
+    },
+
+    "form": {
+      "post": "الوظيفة",
+      "pinCode": "الرمز البريدي"
+    },
+    "modal": {
+      "add": "إضافة وظيفة",
+      "edit": "تعديل الوظيفة",
+      "view": "عرض الوظيفة"
+    },
+     "toast": {
+      "added": "تمت إضافة الوظيفة بنجاح",
+      "updated": "تم تحديث الوظيفة بنجاح"
+    },
+
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "سيتم حذف هذه الوظيفة نهائيًا"
+    }
+    },
+ "placePage": {
+    "title": "المكان",
+  "empty": "لا توجد أماكن",
+  "list": {
+    "columns": {
+      "place": "المكان"
+    }
+  },
+  "toast": {
+    "updated": "تم تحديث المكان بنجاح",
+    "deleted": "تم حذف المكان بنجاح",
+    "added": "تمت إضافة المكان بنجاح"
+  },
+  "confirm": {
+    "title": "هل أنت متأكد؟",
+  "delete": "هل تريد حذف هذا المكان؟"
+},
+  "modal": {
+    "add": "إضافة مكان",
+    "view": "عرض المكان"
+  },
+  "form": {
+    "place": "المكان"
+  }
+},
+"statePage": {
+    "title": "الولاية",
+    "empty": "لا توجد ولايات",
+
+    "list": {
+      "columns": {
+        "state": "الولاية"
+      }
+    },
+
+    "form": {
+      "state": "اسم الولاية"
+    },
+
+    "modal": {
+      "add": "إضافة ولاية",
+      "edit": "تعديل الولاية",
+      "view": "عرض الولاية"
+    },
+
+    "toast": {
+      "added": "تمت إضافة الولاية بنجاح",
+      "updated": "تم تحديث الولاية بنجاح",
+      "deleted": "تم حذف الولاية بنجاح",
+      "error": "حدث خطأ ما، يرجى المحاولة مرة أخرى"
+    },
+
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "سيتم حذف هذه الولاية نهائيًا"
+    }
+  },
+  
+  "religionPage": {
+    "title": "الديانة",
+    "empty": "لا توجد ديانات",
+
+    "table": {
+      "religion": "الديانة"
+    },
+
+    "form": {
+      "religion": "الديانة"
+    },
+
+    "modal": {
+      "add": "إضافة ديانة",
+      "edit": "تعديل الديانة",
+      "view": "عرض الديانة"
+    },
+
+    "toast": {
+      "added": "تمت إضافة الديانة بنجاح",
+      "updated": "تم تحديث الديانة بنجاح",
+      "deleted": "تم حذف الديانة بنجاح",
+      "error": "حدث خطأ ما، يرجى المحاولة مرة أخرى"
+    },
+
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "هل تريد حذف هذه الديانة؟"
+    }
+  },
+"districtPage": {
+    "title": "المنطقة",
+    "empty": "لا توجد مناطق",
+
+    "table": {
+      "district": "المنطقة"
+    },
+
+    "form": {
+      "district": "المنطقة"
+    },
+
+    "modal": {
+      "add": "إضافة منطقة",
+      "edit": "تعديل المنطقة",
+      "view": "عرض المنطقة"
+    },
+
+    "toast": {
+      "added": "تمت إضافة المنطقة بنجاح",
+      "updated": "تم تحديث المنطقة بنجاح"
+    },
+
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "سيتم حذف هذه المنطقة نهائيًا"
+    }
+  },
+  "castePage": {
+    "title": "الطائفة",
+    "empty": "لا توجد طوائف",
+
+    "table": {
+      "caste": "الطائفة"
+    },
+
+    "form": {
+      "caste": "الطائفة"
+    },
+
+    "modal": {
+      "add": "إضافة طائفة",
+      "edit": "تعديل الطائفة",
+      "view": "عرض الطائفة"
+    },
+
+    "toast": {
+      "added": "تمت إضافة الطائفة بنجاح",
+      "updated": "تم تحديث الطائفة بنجاح",
+      "deleted": "تم حذف الطائفة بنجاح",
+      "error": "حدث خطأ ما، يرجى المحاولة مرة أخرى"
+    },
+
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "هل تريد حذف هذه الطائفة؟"
+    }
+  },
+  "categoryPage": {
+  "title": "الفئة",
+  "empty": "لا توجد فئات",
+
+  "table": {
+    "category": "الفئة"
+  },
+
+  "form": {
+    "category": "الفئة"
+  },
+
+  "modal": {
+    "add": "إضافة فئة",
+    "edit": "تعديل فئة",
+    "view": "عرض فئة"
+  },
+
+  "toast": {
+    "added": "تمت إضافة الفئة بنجاح",
+    "updated": "تم تحديث الفئة بنجاح",
+    "deleted": "تم حذف الفئة بنجاح",
+    "error": "حدث خطأ ما، يرجى المحاولة مرة أخرى"
+  },
+
+  "confirm": {
+    "title": "هل أنت متأكد؟",
+    "delete": "هل تريد حذف هذه الفئة؟"
+  }
+  },
+  "standardPage": {
+    "title": "المعيار",
+    "empty": "لا توجد معايير",
+    "form": {
+      "language": "اللغة"
+    },
+    "table": {
+      "language": "اللغة"
+    },
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "هل تريد حذف هذا المعيار؟"
+    }
+  },
+  "divisionPage": {
+    "title": "القسم",
+    "empty": "لا توجد أقسام",
+    "form": {
+      "division": "القسم"
+    },
+    "table": {
+      "division": "القسم"
+    },
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "هل تريد حذف هذا القسم؟"
+    }
+  },
+  "madrassaStandardPage": {
+    "title": "المعيار المدرسي",
+    "empty": "لا توجد معايير مدرسية",
+    "form": {
+      "standard": "المعيار"
+    },
+    "table": {
+      "standard": "المعيار"
+    },
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "هل تريد حذف هذا المعيار المدرسي؟"
+    }
+  },
+  "accYearPage": {
+  "title": "السنة الأكاديمية",
+  "empty": "لم يتم العثور على سنوات أكاديمية",
+  "form": {
+    "accYear": "السنة الأكاديمية",
+    "fromDate": "من تاريخ",
+    "toDate": "إلى تاريخ",
+    "status": "الحالة"
+  },
+  "table": {
+    "accYear": "السنة الأكاديمية",
+    "fromDate": "من تاريخ",
+    "toDate": "إلى تاريخ",
+    "status": "الحالة"
+  },
+  "validation": {
+    "toDateMustBeAfterFromDate": "يجب أن يكون تاريخ الانتهاء بعد تاريخ البداية"
+  },
+  "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "هل تريد حذف هذه السنة الأكاديمية؟"
+    }
+},
+  "madrassaDivisionPage": {
+    "title": "قسم المدرسة",
+    "empty": "لا توجد أقسام مدرسية",
+    "form": {
+      "division": "القسم"
+    },
+    "table": {
+      "division": "القسم"
+    },
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "هل تريد حذف هذا القسم المدرسي؟"
+    }
+  },
+  "languagePage": {
+    "title": "اللغة",
+    "empty": "لا توجد لغات",
+    "form": {
+      "language": "اللغة"
+    },
+    "table": {
+      "language": "اللغة"
+    }
+  },
+  "vehicleTypePage": {
+    "title": "نوع المركبة",
+    "empty": "لا توجد أنواع مركبات",
+    "form": {
+      "vehicleType": "نوع المركبة"
+    },
+    "table": {
+      "vehicleType": "نوع المركبة"
+    },
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "هل تريد حذف هذا النوع من المركبات؟"
+    }
+  },
+  "subjectPage": {
+    "title": "الموضوع",
+    "empty": "لا توجد مواضيع",
+    "form": {
+      "subject": "الموضوع"
+    },
+    "table": {
+      "subject": "الموضوع"
+    },
+    "confirm": {
+      "title": "هل أنت متأكد؟",
+      "delete": "هل تريد حذف هذا الموضوع؟"
+    }
+  },
+  "vehicleRegisterPage": {
+    "title": "سجل المركبات",
+    "empty": "لا توجد سجلات مركبات",
+
+    "sections": {
+      "vehicleInfo": "معلومات المركبة",
+      "insurance": "تفاصيل التأمين",
+      "tax": "تفاصيل الضريبة",
+      "pollution": "تفاصيل التلوث"
+    },
+
+    "form": {
+      "vehicleNo": "رقم المركبة",
+      "vehicleType": "نوع المركبة",
+      "driverName": "اسم السائق",
+      "driverLicense": "رخصة السائق",
+      "route": "المسار",
+
+      "vehicleRegisterNo": "رقم تسجيل المركبة",
+      "staffId": "رقم الموظف",
+      "noOfSeat": "عدد المقاعد",
+
+      "insuranceStart": "تاريخ بدء التأمين",
+      "insuranceEnd": "تاريخ انتهاء التأمين",
+
+      "taxStart": "تاريخ بدء الضريبة",
+      "taxEnd": "تاريخ انتهاء الضريبة",
+
+      "pollutionStart": "تاريخ بدء فحص التلوث",
+      "pollutionEnd": "تاريخ انتهاء فحص التلوث",
+
+      "status": "الحالة"
+    },
+
+    "placeholder": {
+      "vehicleNumber": "مثال: KL-07-AB-1234",
+      "vehicleRegisterNo": "مثال: REG-5566",
+      "staffId": "أدخل رقم الموظف",
+      "noOfSeat": "مثال: 45",
+      "date": "يوم-شهر-سنة",
+      "selectVehicleType": "اختر معرف نوع المركبة"
+    },
+
+    "table": {
+      "vehicleNumber": "رقم المركبة",
+      "vehicleType": "نوع المركبة",
+      "driverName": "اسم السائق",
+      "route": "المسار",
+      "registerNo": "رقم التسجيل",
+      "seats": "عدد المقاعد",
+      "insuranceEnd": "انتهاء التأمين",
+      "taxEnd": "انتهاء الضريبة",
+      "pollutionEnd": "انتهاء فحص التلوث",
+      "status": "الحالة"
+    },
+
+    "confirm": {
+      "delete": "هل تريد حذف سجل المركبة هذا؟"
+    }
+  },
+  "vehicleRoutes": {
+    "title": "المسارات",
+    "empty": "لا توجد مسارات",
+
+    "form": {
+      "route": "اسم المسار",
+      "vehicle": "المركبة",
+      "startPoint": "نقطة البداية",
+      "endPoint": "نقطة النهاية",
+      "distance": "المسافة (كم)"
+    },
+
+    "placeholder": {
+      "route": "أدخل اسم المسار",
+      "startPoint": "أدخل نقطة البداية",
+      "endPoint": "أدخل نقطة النهاية",
+      "distance": "مثال: 15.5"
+    },
+
+    "table": {
+      "route": "اسم المسار",
+      "vehicle": "المركبة",
+      "startPoint": "نقطة البداية",
+      "endPoint": "نقطة النهاية",
+      "distance": "المسافة (كم)"
+    },
+
+    "confirm": {
+      "delete": "هل تريد حذف هذا المسار؟"
+    }
+  },
+  
+  "employee": {
+    "title": "الموظف",
+
+    "sections": {
+      "basicDetails": "البيانات الأساسية",
+      "guardianDetails": "بيانات ولي الأمر",
+      "bankDetails": "تفاصيل البنك",
+      "systemFields": "حقول النظام"
+    },
+
+    "form": {
+      "employeeName": "اسم الموظف",
+      "designation": "المسمى الوظيفي",
+      "dob": "تاريخ الميلاد",
+      "maritalStatus": "الحالة الاجتماعية",
+      "gender": "الجنس",
+      "qualification": "المؤهل العلمي",
+      "address": "العنوان",
+      "mobileNo": "رقم الجوال",
+      "email": "البريد الإلكتروني",
+      "joiningDate": "تاريخ الانضمام",
+      "terminationDate": "تاريخ إنهاء الخدمة",
+      "bloodGroup": "فصيلة الدم",
+      "narration": "ملاحظات",
+      "employeeCode": "رمز الموظف",
+      "voucherNo": "رقم القسيمة",
+      "suffixPrefix": "اللاحقة / البادئة",
+      "guardian": "اسم ولي الأمر",
+      "relation": "العلاقة",
+      "remark": "ملاحظة",
+      "bankName": "اسم البنك",
+      "branchName": "اسم الفرع",
+      "accountNo": "رقم الحساب",
+      "ifscCode": "رمز IFSC",
+      "status":"الحالة"
+    },
+
+    "maritalStatus": {
+      "single": "أعزب",
+      "married": "متزوج",
+      "divorced": "مطلق",
+      "widowed": "أرمل"
+    },
+
+    "gender": {
+      "male": "ذكر",
+      "female": "أنثى",
+      "other": "آخر"
+    },
+
+    "relation": {
+      "father": "الأب",
+      "mother": "الأم",
+      "spouse": "الزوج / الزوجة",
+      "sibling": "الأخ / الأخت",
+      "other": "أخرى"
+    },
+
+    "validation": {
+      "invalidMobile": "يرجى إدخال رقم جوال صحيح مكون من 10 أرقام",
+      "invalidEmail": "يرجى إدخال بريد إلكتروني صحيح"
+    },
+
+    "table": {
+      "employeeCode": "رمز الموظف",
+      "employeeName": "اسم الموظف",
+      "designation": "المسمى الوظيفي",
+      "mobile": "رقم الجوال",
+      "email": "البريد الإلكتروني",
+"gender": "الجنس",
+"bloodGroup": "فصيلة الدم",
+"joiningDate": "تاريخ الانضمام"
+    }
+  },
+"busRegister": {
+    "title": "تسجيل الحافلة"
+  },
+  "transport": {
+    "vehicle": "المركبة",
+    "route": "المسار",
+    "fare": "الأجرة",
+    "selectVehicle": "اختر المركبة",
+    "selectRoute": "اختر المسار"
+  },
+  "student": {
+    "admissionNo": "رقم القبول",
+    "standard": "الصف",
+    "division": "الشعبة",
+    "selectStandard": "اختر الصف",
+    "selectDivision": "اختر الشعبة"
+  },
+  "academic": {
+    "accYear": "السنة الدراسية",
+    "selectAccYear": "اختر السنة الدراسية"
+  },
+
+  
+  "currentStatus": {
+    "title": "الحالة الحالية"
+  },
+  "status": {
+    "activeStatus": "الحالة النشطة",
+    "updateStatus": "حالة التحديث",
+    "admissionStatus": "حالة القبول",
+    "updateDate": "تاريخ التحديث"
+  },
+
+  "attendance": {
+    "studentAttendance": "حضور الطلاب"
+  },
+
+  "studentAdmission": {
+    "add": "إضافة قبول طالب",
+    "edit": "تعديل قبول طالب",
+
+    "gender": {
+      "male": "ذكر",
+      "female": "أنثى",
+      "other": "أخرى"
+    },
+     "title": "قبول الطالب",
+    "table": {
+      "admissionNo": "رقم القبول",
+      "studentName": "اسم الطالب",
+      "gender": "الجنس",
+      "father": "اسم الأب",
+      "mobile": "رقم الجوال",
+      "doj": "تاريخ الانضمام"
+    },
+
+    "relation": {
+      "father": "الأب",
+      "mother": "الأم",
+      "guardian": "الوصي",
+      "uncle": "العم / الخال",
+      "aunt": "العمة / الخالة",
+      "other": "أخرى"
+    },
+
+    "sections": {
+      "academicDetails": "التفاصيل الأكاديمية",
+      "personalDetails": "التفاصيل الشخصية",
+      "familyDetails": "تفاصيل العائلة",
+      "addressDetails": "تفاصيل العنوان",
+      "previousSchoolDetails": "تفاصيل المدرسة السابقة",
+      "admissionDetails": "تفاصيل القبول",
+      "madrassaDetails": "تفاصيل المدرسة الدينية",
+      "tcDetails": "تفاصيل شهادة النقل",
+      "bankDetails": "تفاصيل البنك",
+      "achievementDetails": "تفاصيل الإنجازات",
+      "artsAchievements": "إنجازات الفنون",
+      "sportsAchievements": "إنجازات الرياضة",
+      "statusDetails": "تفاصيل الحالة"
+    },
+
+    "form": {
+      "accYear": "السنة الأكاديمية",
+      "admno": "رقم القبول",
+      "scode": "رمز الطالب",
+      "section": "القسم",
+
+      "name": "اسم الطالب",
+      "gender": "الجنس",
+      "aadharNo": "رقم آدهار",
+      "dob": "تاريخ الميلاد",
+      "dobInWords": "تاريخ الميلاد بالكلمات",
+      "placeOfBirth": "مكان الميلاد",
+      "bloodGroup": "فصيلة الدم",
+      "identityMark1": "علامة مميزة 1",
+      "identityMark2": "علامة مميزة 2",
+      "deformity": "تشوه",
+      "vaccinationDate": "تاريخ التطعيم",
+
+      "father": "اسم الأب",
+      "mother": "اسم الأم",
+      "guardian": "اسم الوصي",
+      "relation": "العلاقة",
+      "occupation": "المهنة",
+      "motherMobile": "هاتف الأم",
+
+      "houseName": "اسم المنزل",
+      "street": "الشارع",
+      "place": "المكان",
+      "post": "البريد",
+      "district": "المنطقة",
+      "state": "الولاية",
+      "nationality": "الجنسية",
+      "landPhone": "هاتف أرضي",
+      "mobile": "الجوال",
+      "email": "البريد الإلكتروني",
+
+      "preTcNo": "رقم شهادة النقل السابقة",
+      "preTcDate": "تاريخ شهادة النقل السابقة",
+      "preTcSchool": "المدرسة السابقة",
+      "previousClass": "الصف السابق",
+
+      "doj": "تاريخ الانضمام",
+      "religion": "الدين",
+      "category": "الفئة",
+      "caste": "الطائفة",
+      "stdOnAdm": "الصف عند القبول",
+      "divOnAdm": "الشعبة عند القبول",
+      "medium": "لغة الدراسة",
+      "firstLanguage": "اللغة الأولى",
+      "secondLanguage": "اللغة الثانية",
+      "motherTongue": "اللغة الأم",
+      "concessionType": "نوع الخصم",
+
+      "madrassaAdmNo": "رقم قبول المدرسة الدينية",
+      "madrassaStd": "صف المدرسة الدينية",
+      "madrassaDiv": "شعبة المدرسة الدينية",
+
+      "tcNumber": "رقم شهادة النقل",
+      "tcDate": "تاريخ شهادة النقل",
+      "tcStd": "صف شهادة النقل",
+      "tcDiv": "شعبة شهادة النقل",
+
+      "bankName": "اسم البنك",
+      "accountNo": "رقم الحساب",
+
+      "artsSchool": "الفنون - مستوى المدرسة",
+      "artsDistrict": "الفنون - مستوى المنطقة",
+      "artsState": "الفنون - مستوى الولاية",
+      "artsNational": "الفنون - المستوى الوطني",
+
+      "sportsSchool": "الرياضة - مستوى المدرسة",
+      "sportsDistrict": "الرياضة - مستوى المنطقة",
+      "sportsState": "الرياضة - مستوى الولاية",
+      "sportsNational": "الرياضة - المستوى الوطني",
+
+      "relativeStatus": "حالة الأقارب",
+      "busStatus": "حالة الحافلة",
+      "hostelStatus": "حالة السكن",
+      "activeStatus": "الحالة"
+    },
+
+    "validation": {
+      "invalidMobile": "رقم الجوال غير صالح",
+      "invalidEmail": "البريد الإلكتروني غير صالح",
+      "invalidAadhar": "رقم آدهار غير صالح"
+    }
+  },
+
+  "feeMonthPage": {
+    "title": "شهر الرسوم",
+    "empty": "لم يتم العثور على أشهر الرسوم",
+    "table": {
+      "feeMonth": "شهر الرسوم",
+      "orderNo": "رقم الطلب",
+      "busMonth": "شهر الحافلة"
+    },
+    "form": {
+      "feeMonth": "شهر الرسوم",
+      "feeMonthPlaceholder": "مثال: أبريل",
+      "orderNo": "رقم الطلب",
+      "busMonth": "شهر الحافلة",
+      "busMonthPlaceholder": "مثال: أبر",
+      "status": "الحالة"
+    },
+    "modal": {
+      "add": "إضافة شهر الرسوم",
+      "edit": "تعديل شهر الرسوم",
+      "view": "عرض شهر الرسوم"
+    },
+    "toast": {
+      "added": "تمت إضافة شهر الرسوم بنجاح",
+      "updated": "تم تحديث شهر الرسوم بنجاح",
+      "deleted": "تم حذف شهر الرسوم بنجاح",
+      "error": "حدث خطأ ما، يرجى المحاولة مرة أخرى",
+      "fetchError": "فشل في جلب أشهر الرسوم"
+    },
+    "confirm": {
+      "delete": "هل تريد حذف شهر الرسوم هذا؟"
+    }
+  },
+
+  "feeSettingsPage": {
+    "title": "إعدادات الرسوم",
+    "empty": "لم يتم العثور على إعدادات رسوم",
+    "table": {
+      "accYear": "السنة الأكاديمية",
+      "standard": "الصف",
+      "feeMonth": "شهر الرسوم",
+      "amount": "المبلغ",
+      "dueDate": "تاريخ الاستحقاق",
+      "status": "الحالة"
+    },
+    "form": {
+      "accYear": "السنة الأكاديمية",
+      "standardId": "الصف",
+      "feeMonthId": "شهر الرسوم",
+      "ledgerId": "دفتر الأستاذ",
+      "amount": "المبلغ",
+      "startingDate": "تاريخ البداية",
+      "dueDate": "تاريخ الاستحقاق",
+      "refundable": "قابل للاسترجاع",
+      "newAdmission": "قبول جديد",
+      "consession": "خصم",
+      "status": "الحالة",
+      "taxId": "الضريبة",
+      "taxType": "نوع الضريبة"
+    },
+    "modal": {
+      "add": "إضافة إعداد الرسوم",
+      "edit": "تعديل إعداد الرسوم",
+      "view": "عرض إعداد الرسوم"
+    },
+    "toast": {
+      "added": "تمت إضافة إعداد الرسوم بنجاح",
+      "updated": "تم تحديث إعداد الرسوم بنجاح",
+      "deleted": "تم حذف إعداد الرسوم بنجاح",
+      "error": "حدث خطأ ما، يرجى المحاولة مرة أخرى",
+      "fetchError": "فشل في جلب إعدادات الرسوم"
+    },
+    "confirm": {
+      "delete": "هل تريد حذف إعداد الرسوم هذا؟"
+    }
+  },
+
+  "common": {
+    "date": "التاريخ",
+    "narration": "ملاحظات",
+    "select": "اختر",
+    "loading": "جاري التحميل...",
+    "adding": "جاري الإضافة...",
+    "updating": "جاري التحديث...",
+    "search": "بحث",
+"validation": {
+    "required": "هذه الخانة مطلوبة"
+  },
+  "messages": {
+    "addSuccess": "تمت إضافة {{item}} بنجاح",
+    "updateSuccess": "تم تحديث {{item}} بنجاح",
+    "error": "حدث خطأ ما. يرجى المحاولة مرة أخرى."
+  },
+    
+    "table": {
+      "doj": "تاريخ الانضمام",
+    "remark": "ملاحظة",
+      "status": "الحالة",
+      "nationality": "الجنسية",
+      "createdUser": "أنشئ بواسطة",
+      "createdDate": "تاريخ الإنشاء",
+      "actions": "الإجراءات",
+      "noData": "لا توجد بيانات",
+      "slNo": "رقم",
+      "validation": {
+        "required": "هذه الخانة مطلوبه"
+      }
+    },
+    "actions": {
+      "new": "جديد",
+      "view": "عرض",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "save": "حفظ",
+      "close": "إغلاق",
+      "createdUser": "أنشئ بواسطة",
+      "createdDate": "تاريخ الإنشاء",
+      "empty": "لا توجد بيانات",
+      "cancel": "إلغاء"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "yes": "نعم",
+    "no": "لا",
+    "noData": "لا توجد بيانات"
+  },
+  "complaintRegisterPage": {
+    "modal": {
+      "add": "إضافة شكوى",
+      "edit": "تعديل الشكوى",
+      "view": "عرض الشكوى"
+    },
+    "form": {
+      "name": "اسم الشاكي",
+      "phone": "رقم الهاتف",
+      "category": "فئة الشكوى",
+      "complaint": "وصف الشكوى",
+      "priority": "الأولوية",
+      "assignedTo": "مسند إلى",
+      "status": "الحالة",
+      "remarks": "ملاحظات"
+    },
+    "table": {
+      "name": "اسم الشاكي",
+      "phone": "رقم الهاتف",
+      "category": "الفئة",
+      "complaint": "الشكوى",
+      "priority": "الأولوية",
+      "assignedTo": "مسند إلى",
+      "status": "الحالة",
+      "remarks": "ملاحظات"
+    },
+    "toast": {
+      "added": "تم تسجيل الشكوى بنجاح",
+      "updated": "تم تحديث الشكوى بنجاح",
+      "deleted": "تم حذف الشكوى بنجاح",
+      "error": "فشل في حفظ الشكوى",
+      "fetchError": "فشل في جلب الشكاوى"
+    },
+    "confirm": {
+      "delete": "هل تريد حذف هذه الشكوى؟"
+    },
+    "empty": "لم يتم العثور على شكاوى"
+  }
+  ,
+"currencyPage": {
+  "title": "العملة",
+  "empty": "لا توجد عملات",
+  "table": {
+    "symbol": "الرمز",
+    "name": "اسم العملة",
+    "subunit": "الوحدة الفرعية",
+    "decimals": "عدد المنازل العشرية",
+    "narration": "البيان"
+  },
+  "form": {
+    "symbol": "رمز العملة",
+    "name": "اسم العملة",
+    "subunit": "اسم الوحدة الفرعية",
+    "decimals": "عدد المنازل العشرية",
+    "narration": "البيان"
+  },
+  "modal": {
+    "add": "إضافة عملة",
+    "edit": "تعديل عملة",
+    "view": "عرض عملة"
+  },
+  "toast": {
+    "added": "تمت إضافة العملة بنجاح",
+    "updated": "تم تحديث العملة بنجاح",
+    "deleted": "تم حذف العملة بنجاح",
+    "error": "حدث خطأ ما. يرجى المحاولة مرة أخرى"
+  },
+  "confirm": {
+    "delete": "هل أنت متأكد أنك تريد حذف هذه العملة؟"
+  }
+}
+}

@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap');
+
+* {
+  /* font-family: "Montserrat", sans-serif; */
+  /* font-family: "Inter", sans-serif; */
+  font-family: 'Outfit', sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* @theme {
+  --color-*: initial;
+  --color-white: #000000;
+  --color-purple: #3f3cbb;
+  --color-midnight: #121063;
+  --color-tahiti: #3ab7bf;
+  --color-bermuda: #78dcca;
+
+} */
+.home-page{
+  background-image:linear-gradient(rgba(255, 255, 255, 0.681),rgba(255, 255, 255, 0.681)), url('/images/CRISTAL BACKGROUND new.jpg.jpeg');
+  background-attachment: fixed;
+  height: 100vh;
+  overflow-y: auto;
+  background-position: fixed;
+  background-size: cover;
+}
+.bg-primary {
+  @apply bg-[#002855];
+}
+.textarea-height .ck-editor__editable {
+  min-height: 200px !important;
+}
+.text-primary {
+  @apply text-[#002855];
+}
+
+/* In your global CSS (index.css or App.css) */
+input, select, textarea {
+  font-size: 13px !important;
+}
+html, body {
+  touch-action: pan-x pan-y; /* allows scrolling but blocks pinch-zoom */
+}

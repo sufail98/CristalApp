@@ -1,0 +1,2768 @@
+{
+  "common": {
+    "date": "Date",
+    "reset": "Reset",
+    "narration": "Narration",
+    "select": "Select",
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "class": "Class",
+    "adding": "Adding...",
+    "updating": "Updating...",
+    "selectAll": "Select All",
+    "search": "Search",
+    "filters": "Filters",
+    "accyear": "Academic Year",
+    "standard": "Standard",
+    "division": "Division",
+    "validation": {
+      "required": "This field is required",
+      "endDateAfterStart": "End date must be after start date",
+      "invalidMobile": "Please enter a valid 10 digit mobile number"
+    },
+    "messages": {
+      "addSuccess": "{{item}} added successfully",
+      "updateSuccess": "{{item}} updated successfully",
+      "deleteSuccess": "{{item}} deleted successfully",
+      "error": "Something went wrong. Please try again.",
+      "noRecords": "No records found for the selected filter",
+      "found": "Found {{count}} record(s)"
+    },
+    "confirm": {
+      "title": "Are you sure?"
+    },
+    "table": {
+      "busmonth": "Bus Month",
+      "doj": "DOJ",
+      "remark": "Remark",
+      "status": "Status",
+      "nationality": "Nationality",
+      "createdUser": "Created User",
+      "createdDate": "Created Date",
+      "actions": "Actions",
+      "noData": "No data found",
+      "slNo": "Sl No",
+      "validation": {
+        "required": "This field is required"
+      }
+    },
+    "actions": {
+      "new": "New",
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "save": "Save",
+      "update": "Update",
+      "close": "Close",
+      "createdUser": "Created User",
+      "createdDate": "Created Date",
+      "empty": "No data found",
+      "cancel": "Cancel",
+      "reset": "Reset",
+      "list": "List",
+      "refresh": "Refresh",
+      "saving": "Saving...",
+      "addRow": "Add Row"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "yes": "Yes",
+    "no": "No",
+    "noData": "No data found"
+  },
+  "apps": {
+    "frontoffice": "Front Office",
+    "admission": "Admission",
+    "students": "Students",
+    "fees": "Fees",
+    "accounts": "Accounts",
+    "exam": "Exam",
+    "attendance": "Attendance",
+    "payroll": "Payroll",
+    "dashboard": "Dashboard",
+    "website": "Website",
+    "calendar": "Calendar",
+    "designation": "Designation",
+    "employeecategory": "Employee Category",
+    "employees": "Employees",
+    "settings": "Settings",
+    "inventory": "Inventory",
+    "timetable": "Time Table",
+    "certificate": "Certificate",
+    "noticeboard": "Notice Board",
+    "library": "Library"
+  },
+  "menus": {
+    "master": "Master",
+    "registration": "Registration",
+    "dashboard": "Dashboard",
+    "students": "Students",
+    "applications": "Applications",
+    "reports": "Reports",
+    "ledger": "Ledger",
+    "vouchers": "Vouchers",
+    "collections": "Collections",
+    "refunds": "Refunds",
+    "schedule": "Schedule",
+    "results": "Results",
+    "settings": "Settings",
+    "register": "Register",
+    "payroll":{
+      "salaryprocess":"Salary Process",
+      "salarygrade":"Salary Grade",
+      "salarycomponent":"Salary Component",
+      "bonusDeduction":"Bonus & Deduction",
+      "staffHolidayRegister":"Staff Holiday Register",
+      "salaryAdvancePayment":"Salary Advance Payment",
+      "salaryMaster":"Salary Master",
+      "payhead":"Pay Head",
+      "salaryslip":"Salary Slip",
+    "attentancePayroll":"Attentance Payroll",
+    "individualAttendanceReport":"Individual Attendance Report"
+    },
+    "taxMasterPage": {
+      "title": "Tax Master",
+      "table": {
+        "taxName": "Tax Name",
+        "rate": "Rate",
+        "calculatingMode": "Calculating Mode",
+        "active": "Active",
+        "narration": "Narration"
+      },
+      "form": {
+        "taxName": "Tax Name",
+        "rate": "Rate",
+        "calculatingMode": "Calculating Mode",
+        "active": "Active",
+        "narration": "Narration"
+      },
+      "modal": {
+        "add": "Add Tax Master",
+        "edit": "Edit Tax Master",
+        "view": "View Tax Master"
+      },
+      "toast": {
+        "added": "Tax master added successfully",
+        "updated": "Tax master updated successfully",
+        "deleted": "Tax master deleted successfully",
+        "error": "Something went wrong"
+      },
+      "confirm": {
+        "delete": "Are you sure you want to delete this tax master?"
+      },
+      "empty": "No tax masters found"
+    },
+    "fees": {
+      "registration": "Transaction",
+      "feesCollection": "Fees Collection",
+      "feemonth": "Fee Month",
+      "feesettings": "Fee Settings",
+      "feereminder": "Fee Reminder",
+      "individualfeesettings": "Individual Fee Settings",
+      "feePaymentReport": "Fee Collection Report",
+      "feeReport": "Fee Pending Report",
+      "feeCancelReport": "Fee Cancel Report"
+    },
+    "noticeboard": {
+      "title": "Notice Board",
+      "classDiary": "Class Diary",
+      "feedMaster": "Feed Master",
+      "feedmasterreport": "Feed Master Report",
+      "registration": "Registration"
+    },
+    "settings": {
+      "currency": "currency",
+      "currencyconvertion": "Currency Conversion",
+      "generalReminder": "General Reminder",
+      "financialYear": "FinancialYear",
+      "usergroup": "User Group"
+    },
+    "exam": {
+      "dashboard": "Dashboard",
+      "master": "Master",
+      "examterm": "Exam Term",
+      "examtype": "Exam Type",
+      "examgrade": "Exam Grade",
+      "subject": "Subject",
+      "gradeplan": "Grade Plan",
+      "gradesettings": "Grade Settings",
+      "markentry": "Mark Entry",
+      "markscheme": "Mark Scheme",
+      "schedule": "Schedule",
+      "marks": "Marks Entry",
+      "results": "Results",
+      "reports": "Reports",
+      "registration": "Registration",
+      "scholasticterms": "Exam scholasticterms"
+    },
+    "admission": {
+      "reports": "Reports",
+      "admissionReport": "Admission Report",
+      "transportReport": "Transport Report",
+      "dashboard": "Dashboard",
+      "master": "Master",
+      "registration": "Registration",
+      "section": "Section",
+      "nationality": "Nationality",
+      "place": "Place",
+      "post": "Post",
+      "district": "District",
+      "state": "State",
+      "religion": "Religion",
+      "caste": "Caste",
+      "category": "Category",
+      "standard": "Standard",
+      "division": "Division",
+      "consessiontype": "Concession Type",
+      "madrassastandard": "Madrassa Standard",
+      "madrassadivision": "Madrassa Division",
+      "language": "Language",
+      "accyear": "Acc Year",
+      "vehicletype": "Vehicle Type",
+      "subject": "Subject",
+      "vehicleregister": "Vehicle Register",
+      "routes": "Routes",
+      "employee": "Employee",
+      "busregister": "Bus Register",
+      "currentstatus": "Current Status",
+      "studentattendance": "Student Attendance",
+      "studentadmission": "Student Admission",
+      "classpromotion": "Class Promotion",
+      "classtransfer": "Class Transfer",
+      "examscholasticterms": "Examscholasticterms",
+      "admissionRegister": "Admission Register",
+      "material": "Material",
+      "groups": {
+        "admission": "Admission",
+        "academic": "Academic",
+        "transportation": "Transportation"
+      }
+    },
+    "certificate": {
+      "conductcertificate": "Conduct Certificate"
+    },
+    "accounts": {
+      "receivable": "Receivable",
+      "dashboard": "Dashboard",
+      "master": "Master",
+      "accountgroup": "Account Group",
+      "accountledger": "Account Ledger",
+      "bank": "Bank",
+      "transactions": "Transactions",
+      "receipt": "Receipt",
+      "payment": "Payment",
+      "contra": "Contra",
+      "journal": "Journal",
+      "payable": "Payable",
+      "reports": "Reports"
+    },
+    "attendance": {
+      "student": "Student Attendance",
+      "staff": "Staff Attendance",
+      "leave": "Leave",
+      "holiday": "Holiday",
+      "attentanceReport": "Attendance Report",
+      "reports": "Reports",
+      "registration": "Registration"
+    },
+    "frontoffice": {
+      "dashboard": "Dashboard",
+      "visitors": "Visitors",
+      "visitorRegister": "Visitor Register",
+      "calls": "Calls",
+      "complaints": "Complaints",
+      "reports": "Reports",
+      "visitorsReport": "Visitors Report",
+      "complaintReport": "Complaint Register Report",
+      "calllogReport": "Call Log Report",
+      "admissionEnquiryReport": "Admission Enquiry Report",
+      "courier": "Courier Register",
+      "courierRegister": "Courier Register",
+      "courierReport": "Courier Register Report",
+      "appointments": "Appointments",
+      "appointmentRegister": "Appointment Register",
+      "dailylog": "Daily Log",
+      "registration": "Registration"
+    },
+    "visitor": {
+      "modal": {
+        "add": "Add Visitor",
+        "edit": "Edit Visitor"
+      },
+      "form": {
+        "name": "Visitor Name",
+        "phone": "Phone Number",
+        "purpose": "Purpose",
+        "personToMeet": "Person to Meet",
+        "address": "Address",
+        "idProof": "ID Proof",
+        "inTime": "Check-in Time",
+        "outTime": "Check-out Time",
+        "remarks": "Remarks",
+        "status": "Active"
+      },
+      "toast": {
+        "added": "Visitor added successfully",
+        "updated": "Visitor updated successfully",
+        "error": "Failed to save visitor"
+      }
+    },
+    "accountGroupPage": {
+      "title": "Account Groups",
+      "empty": "No account groups found",
+      "table": {
+        "accountGroupCode": "Group Code",
+        "accountGroupName": "Group Name",
+        "groupUnder": "Group Under",
+        "ledgerNextNo": "Ledger Next No",
+        "narration": "Narration"
+      },
+      "form": {
+        "accountGroupCode": "Account Group Code",
+        "accountGroupName": "Account Group Name",
+        "groupUnder": "Group Under",
+        "ledgerNextNo": "Ledger Next No",
+        "narration": "Narration"
+      },
+      "modal": {
+        "add": "Add Account Group",
+        "edit": "Edit Account Group",
+        "view": "View Account Group"
+      },
+      "toast": {
+        "added": "Account group added successfully",
+        "updated": "Account group updated successfully",
+        "deleted": "Account group deleted successfully",
+        "error": "An error occurred",
+        "defaultCannotDelete": "This is marked as default and cannot be deleted"
+      },
+      "confirm": {
+        "delete": "Are you sure you want to delete this account group?"
+      }
+    },
+    "accountLedgerPage": {
+      "title": "Account Ledger",
+      "empty": "No account ledgers found",
+      "table": {
+        "ledgerCode": "Code",
+        "ledgerName": "Ledger Name",
+        "openingBalance": "Opening Balance"
+      },
+      "form": {
+        "ledgerName": "Ledger Name",
+        "ledgerCode": "Ledger Code",
+        "group": "Account Group",
+        "branches": "Branches",
+        "branchRequired": "Please select at least one branch",
+        "crDrRequired": "Please select Cr/Dr for all selected branches"
+      },
+      "modal": {
+        "add": "Add Account Ledger",
+        "edit": "Edit Account Ledger",
+        "view": "View Account Ledger"
+      },
+      "toast": {
+        "added": "Account ledger added successfully",
+        "updated": "Account ledger updated successfully",
+        "deleted": "Account ledger deleted successfully",
+        "error": "An error occurred",
+        "defaultCannotDelete": "This is marked as default and cannot be deleted"
+      },
+      "confirm": {
+        "delete": "Are you sure you want to delete this account ledger?"
+      }
+    },
+    "timetable": {
+      "title": "Timetable",
+      "classtimetable": "Class Timetable",
+      "examtimetable": "Exam Timetable",
+      "periodmaster": "Period Master",
+      "table": {
+        "accYear": "Academic Year",
+        "standard": "Standard",
+        "division": "Division",
+        "day": "Day",
+        "period": "Period",
+        "subject": "Subject"
+      },
+      "filter": {
+        "allaccYear": "All Academic Years",
+        "accYear": "Academic Year",
+        "allstandard": "All Standards",
+        "standard": "Standard",
+        "alldivision": "All Divisions",
+        "division": "Division"
+      },
+      "form": {
+        "accYear": "Academic Year",
+        "standard": "Standard",
+        "division": "Division",
+        "remark": "Remark",
+        "addnewrow": "Add Row",
+        "day": "Day",
+        "period": "Period",
+        "subject": "Subject",
+        "details": "Timetable Details",
+        "remarkPlaceholder": "Enter remark..."
+      },
+      "modal": {
+        "add": "Add Timetable",
+        "edit": "Edit Timetable",
+        "view": "View Timetable"
+      },
+      "toast": {
+        "added": "Timetable added successfully",
+        "updated": "Timetable updated successfully",
+        "deleted": "Timetable deleted successfully",
+        "error": "Operation failed"
+      },
+      "confirm": {
+        "delete": "Delete this timetable?"
+      },
+      "validation": {
+        "minOneRow": "At least one row is required"
+      },
+      "empty": "No timetables found",
+      "noRows": "No rows added. Click \"Add Row\" to begin."
+    },
+    "employeeCategory": {
+      "title": "Employee Category",
+      "table": {
+        "category": "Employee Category",
+        "narration": "Narration"
+      },
+      "form": {
+        "category": "Employee Category",
+        "categoryPlaceholder": "Enter employee category",
+        "narrationPlaceholder": "Enter narration..."
+      },
+      "modal": {
+        "add": "Add Employee Category",
+        "edit": "Edit Employee Category",
+        "view": "View Employee Category"
+      },
+      "toast": {
+        "added": "Employee Category added successfully",
+        "updated": "Employee Category updated successfully",
+        "deleted": "Employee Category deleted successfully",
+        "error": "Operation failed",
+        "fetchError": "Failed to fetch data"
+      },
+      "confirm": {
+        "delete": "Delete this Employee Category?"
+      },
+      "empty": "No employee categories found"
+    },
+    "employees": {
+      "title": "Employees",
+      "reports": "Reports",
+      "employeeReport": "Employee Report",
+      "classChargeReport": "Class Charge Report",
+      "classCharge": "Class Charge",
+      "status": "Status",
+      "table": {
+        "code": "Staff Code",
+        "name": "Staff Name",
+        "designation": "Designation",
+        "category": "Category",
+        "mobile": "Mobile No",
+        "email": "Email",
+        "status": "Status"
+      },
+      "filter": {
+        "designation": "Designation",
+        "allDesignations": "All Designations",
+        "category": "Category",
+        "allCategories": "All Categories",
+        "status": "Status",
+        "allStatus": "All Status",
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "form": {
+        "name": "Staff Name",
+        "namePlaceholder": "Type staff name",
+        "code": "Staff Code",
+        "designation": "Designation",
+        "category": "Category",
+        "mobile": "Mobile No",
+        "address": "Address",
+        "addressPlaceholder": "Type full address",
+        "gender": "Gender",
+        "maritalStatus": "Marital Status",
+        "guardian": "Guardian",
+        "guardianPlaceholder": "Type guardian name",
+        "relation": "Relation",
+        "bloodGroup": "Blood Group",
+        "phone": "Phone No",
+        "phonePlaceholder": "Type phone number",
+        "email": "Email",
+        "emailPlaceholder": "Type email address",
+        "dob": "Date of Birth",
+        "qualification": "Qualification",
+        "qualificationPlaceholder": "Type qualification",
+        "joiningDate": "Joining Date",
+        "terminationDate": "Termination Date",
+        "narration": "Narration",
+        "narrationPlaceholder": "Type narration",
+        "remark": "Remark",
+        "remarkPlaceholder": "Type remark",
+        "bankName": "Bank Name",
+        "bankNamePlaceholder": "Type bank name",
+        "branchName": "Branch Name",
+        "branchNamePlaceholder": "Type branch name",
+        "accountNo": "Account No",
+        "accountNoPlaceholder": "Type account number",
+        "ifscCode": "IFSC Code",
+        "ifscCodePlaceholder": "Type IFSC code",
+        "iqamaNumber": "Iqama No",
+        "iqamaNoPlaceholder": "Type iqama number",
+        "iqamaValidity": "Iqama Validity",
+        "iqamaValidityPlaceholder": "Type iqama validity",
+        "passportNo": "Passport No",
+        "passportNoPlaceholder": "Type passport number",
+        "passportValidity": "Passport Validity",
+        "passportValidityPlaceholder": "Type passport validity"
+      },
+      "tabs": {
+        "personal": "Personal Details",
+        "other": "Other Details",
+        "documents": "Documents"
+      },
+      "section": {
+        "staffDetails": "Staff Details",
+        "bankDetails": "Bank Details",
+        "iqamaDetails": "Iqama Details",
+        "passportDetails": "Passport Details"
+      },
+      "modal": {
+        "add": "Add Staff",
+        "edit": "Edit Staff",
+        "view": "View Staff"
+      },
+      "toast": {
+        "added": "Staff added successfully",
+        "updated": "Staff updated successfully",
+        "deleted": "Staff deleted successfully",
+        "error": "Operation failed",
+        "fetchError": "Failed to fetch data",
+        "notFound": "Employee not found",
+        "idNotFound": "Employee ID not found"
+      },
+      "confirm": {
+        "delete": "Delete this Employee?"
+      },
+      "validation": {
+        "nameRequired": "Employee Name is required",
+        "designationRequired": "Designation is required",
+        "mobileRequired": "Mobile No is required",
+        "mobileInvalid": "Invalid mobile number (10 digits required)",
+        "emailInvalid": "Invalid email format"
+      },
+      "empty": "No employees found"
+    },
+    "designation": {
+      "title": "Designation",
+      "table": {
+        "name": "Designation",
+        "narration": "Narration"
+      },
+      "form": {
+        "name": "Designation Name",
+        "namePlaceholder": "Enter designation name",
+        "narrationPlaceholder": "Enter narration..."
+      },
+      "modal": {
+        "add": "Add Designation",
+        "edit": "Edit Designation",
+        "view": "View Designation"
+      },
+      "toast": {
+        "added": "Designation added successfully",
+        "updated": "Designation updated successfully",
+        "deleted": "Designation deleted successfully",
+        "error": "Operation failed",
+        "fetchError": "Failed to fetch data"
+      },
+      "confirm": {
+        "delete": "Delete this Designation?"
+      },
+      "empty": "No designations found"
+    },
+    "classDiary": {
+      "title": "Class Diary",
+      "table": {
+        "slNo": "Sl No",
+        "title": "Title",
+        "type": "Type",
+        "diaryDate": "Diary Date",
+        "dueDate": "Due Date",
+        "standard": "Standard",
+        "division": "Division",
+        "subject": "Subject",
+        "employee": "Employee",
+        "description": "Description"
+      },
+      "form": {
+        "title": "Diary Title",
+        "titlePlaceholder": "Enter diary title",
+        "type": "Diary Type",
+        "typePlaceholder": "Enter diary type",
+        "academicYear": "Academic Year",
+        "standard": "Standard",
+        "division": "Division",
+        "subject": "Subject",
+        "employee": "Employee",
+        "diaryDate": "Diary Date",
+        "dueDate": "Due Date",
+        "description": "Description",
+        "descriptionPlaceholder": "Enter description...",
+        "status": "Status",
+        "favourite": "Favourite",
+        "attachments": "Attachments",
+        "existingFiles": "Existing Files",
+        "newFiles": "New Files"
+      },
+      "toast": {
+        "added": "Class Diary added successfully",
+        "updated": "Class Diary updated successfully",
+        "deleted": "Class Diary deleted successfully",
+        "error": "Operation failed",
+        "fetchError": "Failed to fetch data"
+      },
+      "confirm": {
+        "delete": "Delete this Class Diary?"
+      },
+      "empty": "No Class Diary entries found"
+    },
+    "feedMaster": {
+      "title": "Feed Master",
+      "table": {
+        "slNo": "Sl No",
+        "feedText": "Feed Text",
+        "feedTarget": "Feed Target"
+      },
+      "form": {
+        "feedText": "Feed Text",
+        "feedTextPlaceholder": "Enter feed text...",
+        "feedTextRequired": "Feed text is required",
+        "feedTarget": "Feed Target",
+        "feedTargetPlaceholder": "Select Target",
+        "feedTargetRequired": "Feed target is required",
+        "standard": "Standard",
+        "selectStandard": "Select Standard",
+        "standardRequired": "Standard required",
+        "division": "Division",
+        "selectDivision": "Select Division",
+        "divisionRequired": "Division required",
+        "standardDivision": "Standard & Division",
+        "active": "Active",
+        "atLeastOneRow": "At least one row is required"
+      },
+      "toast": {
+        "added": "Feed added successfully",
+        "updated": "Feed updated successfully",
+        "deleted": "Feed deleted successfully",
+        "error": "Operation failed",
+        "fetchError": "Failed to fetch data"
+      },
+      "confirm": {
+        "delete": "Delete this Feed?"
+      },
+      "empty": "No feed entries found"
+    },
+    "bankPage": {
+      "title": "Bank Accounts",
+      "empty": "No bank accounts found",
+      "table": {
+        "ledgerCode": "Code",
+        "bankName": "Bank Name",
+        "branchName": "Branch",
+        "openingBalance": "Opening Balance"
+      },
+      "form": {
+        "ledgerName": "Bank Registered Name",
+        "ledgerNamePlaceholder": "Enter bank registered name",
+        "ledgerCode": "Ledger Code",
+        "ledgerCodePlaceholder": "Auto-generated or enter code",
+        "bankname": "Bank",
+        "banknamePlaceholder": "Select or type bank name",
+        "group": "Account Group",
+        "bankaccname": "Bank Account Name",
+        "bankaccnamePlaceholder": "Enter bank account name",
+        "ibanno": "IBAN Number",
+        "ibannoPlaceholder": "Enter IBAN number",
+        "bankBranchName": "Bank Branch",
+        "bankBranchNamePlaceholder": "Enter bank branch name",
+        "accountNo": "Account Number",
+        "accountNoPlaceholder": "Enter account number",
+        "bankSwiftCode": "SWIFT Code",
+        "bankSwiftCodePlaceholder": "Enter SWIFT code",
+        "branches": "Branches",
+        "branch": "Branch",
+        "balance": "Balance",
+        "crDr": "Cr/Dr",
+        "branchRequired": "Please select at least one branch",
+        "crDrRequired": "Please select Cr/Dr for all selected branches"
+      },
+      "modal": {
+        "add": "Add Bank Account",
+        "edit": "Edit Bank Account",
+        "view": "View Bank Account"
+      },
+      "toast": {
+        "added": "Bank account added successfully",
+        "updated": "Bank account updated successfully",
+        "deleted": "Bank account deleted successfully",
+        "error": "An error occurred",
+        "defaultCannotDelete": "This is marked as default and cannot be deleted"
+      },
+      "confirm": {
+        "delete": "Are you sure you want to delete this bank account?"
+      }
+    },
+    "studentsMenu": {
+      "all": "All Students",
+      "new": "New Student",
+      "transfer": "Transfer",
+      "registration": "Registration",
+      "report": "Student Report"
+    },
+    "applicationsMenu": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    }
+  },
+  "loginPage": {
+    "heading": "LOGIN",
+    "description": "Welcome back! Please enter your credentials to access your account.",
+    "usernamePlaceholder": "Username",
+    "passwordPlaceholder": "Password",
+    "loginButton": "Log In",
+    "invalidCredentials": "Invalid username or password."
+  },
+  "homePage": {
+    "heading": "Applications",
+    "description": "Access all your business tools in one place"
+  },
+  "sectionPage": {
+    "title": "Section",
+    "toast": {
+      "added": "Section added successfully",
+      "updated": "Section updated successfully",
+      "deleted": "Section deleted successfully"
+    },
+    "empty": "No sections found",
+    "confirm": {
+      "delete": "Delete this section?"
+    },
+    "default": {
+      "sectionA": "Section A",
+      "sectionB": "Section B"
+    },
+    "list": {
+      "columns": {
+        "name": "Section Name",
+        "strength": "Students Count",
+        "status": "Status",
+        "branchId": "Branch ID",
+        "section": "Section",
+        "prefix": "Prefix"
+      }
+    },
+    "modal": {
+      "add": "Add Section",
+      "view": "View Section",
+      "edit": "Edit Section"
+    },
+    "form": {
+      "name": "Section Name",
+      "strength": "Students Count",
+      "status": "Status",
+      "description": "Description",
+      "section": "Section",
+      "prefix": "Prefix"
+    }
+  },
+  "nationalityPage": {
+    "title": "Nationality",
+    "toast": {
+      "added": "Nationality added successfully",
+      "updated": "Nationality updated successfully"
+    },
+    "confirm": {
+      "delete": "Delete this nationality?"
+    }
+  },
+  "postPage": {
+    "title": "Post",
+    "empty": "No posts found",
+    "table": {
+      "post": "Post",
+      "pinCode": "Pin Code"
+    },
+    "form": {
+      "post": "Post",
+      "pinCode": "Pin Code"
+    },
+    "modal": {
+      "add": "Add Post",
+      "edit": "Edit Post",
+      "view": "View Post"
+    },
+    "toast": {
+      "added": "Post added successfully",
+      "updated": "Post updated successfully"
+    },
+    "confirm": {
+      "delete": "This post will be permanently deleted"
+    }
+  },
+  "placePage": {
+    "title": "Place",
+    "empty": "No places found",
+    "list": {
+      "columns": {
+        "place": "Place"
+      }
+    },
+    "toast": {
+      "updated": "Place updated successfully",
+      "deleted": "Place deleted successfully",
+      "added": "Place added successfully"
+    },
+    "confirm": {
+      "delete": "Delete this place?"
+    },
+    "modal": {
+      "add": "Add Place",
+      "view": "View Place"
+    },
+    "form": {
+      "place": "Place"
+    }
+  },
+  "statePage": {
+    "title": "State",
+    "empty": "No states found",
+    "list": {
+      "columns": {
+        "state": "State"
+      }
+    },
+    "form": {
+      "state": "State Name"
+    },
+    "modal": {
+      "add": "Add State",
+      "edit": "Edit State",
+      "view": "View State"
+    },
+    "toast": {
+      "added": "State added successfully",
+      "updated": "State updated successfully",
+      "deleted": "State deleted successfully",
+      "error": "Something went wrong. Please try again."
+    },
+    "confirm": {
+      "delete": "delete this State?."
+    }
+  },
+  "religionPage": {
+    "title": "Religion",
+    "empty": "No religions found",
+    "table": {
+      "religion": "Religion"
+    },
+    "form": {
+      "religion": "Religion"
+    },
+    "modal": {
+      "add": "Add Religion",
+      "edit": "Edit Religion",
+      "view": "View Religion"
+    },
+    "toast": {
+      "added": "Religion added successfully",
+      "updated": "Religion updated successfully",
+      "deleted": "Religion deleted successfully",
+      "error": "Something went wrong. Please try again"
+    },
+    "confirm": {
+      "delete": "Delete this religion?"
+    }
+  },
+  "districtPage": {
+    "title": "District",
+    "empty": "No districts found",
+    "table": {
+      "district": "District"
+    },
+    "form": {
+      "district": "District"
+    },
+    "modal": {
+      "add": "Add District",
+      "edit": "Edit District",
+      "view": "View District"
+    },
+    "toast": {
+      "added": "District added successfully",
+      "updated": "District updated successfully"
+    },
+    "confirm": {
+      "delete": "Delete this district?"
+    }
+  },
+  "castePage": {
+    "title": "Caste",
+    "empty": "No castes found",
+    "table": {
+      "caste": "Caste"
+    },
+    "form": {
+      "caste": "Caste"
+    },
+    "modal": {
+      "add": "Add Caste",
+      "edit": "Edit Caste",
+      "view": "View Caste"
+    },
+    "toast": {
+      "added": "Caste added successfully",
+      "updated": "Caste updated successfully",
+      "deleted": "Caste deleted successfully",
+      "error": "Something went wrong. Please try again"
+    },
+    "confirm": {
+      "delete": "Delete this caste?"
+    }
+  },
+  "categoryPage": {
+    "title": "Category",
+    "empty": "No categories found",
+    "table": {
+      "category": "Category"
+    },
+    "form": {
+      "category": "Category"
+    },
+    "confirm": {
+      "delete": "Delete this category?"
+    }
+  },
+  "standardPage": {
+    "title": "Standard",
+    "empty": "No standards found",
+    "form": {
+      "language": "Language"
+    },
+    "table": {
+      "language": "Language"
+    },
+    "confirm": {
+      "delete": "delete this standard?"
+    }
+  },
+  "divisionPage": {
+    "title": "Division",
+    "empty": "No divisions found",
+    "form": {
+      "division": "Division"
+    },
+    "table": {
+      "division": "Division"
+    },
+    "confirm": {
+      "delete": " delete this division?"
+    }
+  },
+  "madrassaStandardPage": {
+    "title": "Madrassa Standard",
+    "empty": "No madrassa standards found",
+    "form": {
+      "standard": "Standard"
+    },
+    "table": {
+      "standard": "Standard",
+      "class": "Class"
+    },
+    "confirm": {
+      "delete": "Delete this madrassa standard?"
+    }
+  },
+  "accYearPage": {
+    "title": "Academic Year",
+    "empty": "No academic years found",
+    "confirm": {
+      "delete": "Delete this academic year?"
+    },
+    "form": {
+      "accYear": "Academic Year",
+      "fromDate": "From Date",
+      "toDate": "To Date",
+      "status": "Status"
+    },
+    "table": {
+      "accYear": "Academic Year",
+      "fromDate": "From Date",
+      "toDate": "To Date",
+      "status": "Status"
+    },
+    "validation": {
+      "toDateMustBeAfterFromDate": "To Date must be after From Date"
+    }
+  },
+  "madrassaDivisionPage": {
+    "title": "Madrassa Division",
+    "empty": "No madrassa divisions found",
+    "form": {
+      "division": "Division"
+    },
+    "table": {
+      "division": "Division"
+    },
+    "confirm": {
+      "delete": "Delete this madrassa division?"
+    }
+  },
+  "languagePage": {
+    "title": "Language",
+    "empty": "No languages found",
+    "form": {
+      "language": "Language"
+    },
+    "table": {
+      "language": "Language"
+    },
+    "confirm": {
+      "delete": "Delete this language?"
+    }
+  },
+  "vehicleTypePage": {
+    "title": "Vehicle Type",
+    "empty": "No vehicle types found",
+    "form": {
+      "vehicleType": "Vehicle Type"
+    },
+    "table": {
+      "vehicleType": "Vehicle Type"
+    },
+    "confirm": {
+      "delete": "Delete this vehicle type?"
+    }
+  },
+  "subjectPage": {
+    "title": "Subject",
+    "empty": "No subjects found",
+    "form": {
+      "subject": "Subject"
+    },
+    "table": {
+      "subject": "Subject",
+      "shortName": "Short Name",
+      "status": "Subject Status"
+    },
+    "confirm": {
+      "delete": "Delete this subject?"
+    }
+  },
+  "vehicleRegisterPage": {
+    "title": "Vehicle Register",
+    "empty": "No vehicle registers found",
+    "sections": {
+      "vehicleInfo": "Vehicle Information",
+      "insurance": "Insurance Details",
+      "tax": "Tax Details",
+      "pollution": "Pollution Details"
+    },
+    "form": {
+      "vehicleNo": "Vehicle Number",
+      "vehicleType": "Vehicle Type",
+      "driverName": "Driver Name",
+      "driverLicense": "Driver License",
+      "route": "Route",
+      "vehicleRegisterNo": "Vehicle Register Number",
+      "staffId": "Staff",
+      "noOfSeat": "Number of Seats",
+      "insuranceStart": "Insurance Start Date",
+      "insuranceEnd": "Insurance End Date",
+      "taxStart": "Tax Start Date",
+      "taxEnd": "Tax End Date",
+      "pollutionStart": "Pollution Start Date",
+      "pollutionEnd": "Pollution End Date",
+      "status": "Status",
+      "ledgerId": "Ledger"
+    },
+    "placeholder": {
+      "vehicleNumber": "e.g., KL-07-AB-1234",
+      "vehicleRegisterNo": "e.g., REG-5566",
+      "staffId": "Enter Staff",
+      "noOfSeat": "e.g., 45",
+      "date": "dd-mm-yyyy",
+      "selectVehicleType": "Select Vehicle Type ID"
+    },
+    "table": {
+      "vehicleNo": "Vehicle Number",
+      "vehicleType": "Vehicle Type",
+      "driverName": "Driver Name",
+      "route": "Route",
+      "registerNo": "Register Number",
+      "seats": "Seats",
+      "insuranceEnd": "Insurance End",
+      "taxEnd": "Tax End",
+      "pollutionEnd": "Pollution End",
+      "status": "Status"
+    },
+    "confirm": {
+      "delete": "Delete this vehicle register?"
+    }
+  },
+  "vehicleRoutes": {
+    "title": "Routes",
+    "empty": "No routes found",
+    "form": {
+      "route": "Route Name",
+      "vehicle": "Vehicle",
+      "startPoint": "Start Point",
+      "endPoint": "End Point",
+      "distance": "Distance (km)",
+      "status": "Status"
+    },
+    "placeholder": {
+      "route": "Enter Route Name",
+      "startPoint": "Enter Start Point",
+      "endPoint": "Enter End Point",
+      "distance": "e.g., 15.5"
+    },
+    "table": {
+      "route": "Route Name",
+      "vehicle": "Vehicle",
+      "startPoint": "Start Point",
+      "endPoint": "End Point",
+      "distance": "Distance (km)",
+      "status": "Status"
+    },
+    "confirm": {
+      "delete": "Delete this route?"
+    }
+  },
+  "employee": {
+    "title": "Employee",
+    "sections": {
+      "basicDetails": "Basic Details",
+      "guardianDetails": "Guardian Details",
+      "bankDetails": "Bank Details",
+      "systemFields": "System Fields"
+    },
+    "form": {
+      "employeeName": "Employee Name",
+      "designation": "Designation",
+      "dob": "Date of Birth",
+      "maritalStatus": "Marital Status",
+      "gender": "Gender",
+      "qualification": "Qualification",
+      "address": "Address",
+      "mobileNo": "Mobile Number",
+      "email": "Email",
+      "joiningDate": "Joining Date",
+      "terminationDate": "Termination Date",
+      "bloodGroup": "Blood Group",
+      "narration": "Narration",
+      "employeeCode": "Employee Code",
+      "voucherNo": "Voucher No",
+      "suffixPrefix": "Suffix Prefix",
+      "guardian": "Guardian Name",
+      "relation": "Relation",
+      "remark": "Remark",
+      "bankName": "Bank Name",
+      "branchName": "Branch Name",
+      "accountNo": "Account Number",
+      "ifscCode": "IFSC Code",
+      "status": "Status"
+    },
+    "maritalStatus": {
+      "single": "Single",
+      "married": "Married",
+      "divorced": "Divorced",
+      "widowed": "Widowed"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "relation": {
+      "father": "Father",
+      "mother": "Mother",
+      "spouse": "Spouse",
+      "sibling": "Sibling",
+      "other": "Other"
+    },
+    "validation": {
+      "invalidMobile": "Please enter a valid 10 digit mobile number",
+      "invalidEmail": "Please enter a valid email address"
+    },
+    "table": {
+      "employeeCode": "Employee Code",
+      "employeeName": "Employee Name",
+      "designation": "Designation",
+      "mobile": "Mobile Number",
+      "email": "Email",
+      "gender": "Gender",
+      "bloodGroup": "Blood Group",
+      "joiningDate": "Joining Date"
+    }
+  },
+  "busRegister": {
+    "title": "Bus Register"
+  },
+  "transport": {
+    "vehicle": "Vehicle",
+    "route": "Route",
+    "fare": "Fare",
+    "selectVehicle": "Select Vehicle",
+    "selectRoute": "Select Route"
+  },
+  "student": {
+    "admissionNo": "Admission No",
+    "standard": "Standard",
+    "division": "Division",
+    "selectStandard": "Select Standard",
+    "selectDivision": "Select Division"
+  },
+  "academic": {
+    "accYear": "Academic Year",
+    "selectAccYear": "Select Acc Year"
+  },
+  "currentStatus": {
+    "title": "Current Status"
+  },
+  "status": {
+    "activeStatus": "Active Status",
+    "updateStatus": "Update Status",
+    "admissionStatus": "Admission Status",
+    "updateDate": "Update Date"
+  },
+  "attendance": {
+    "studentAttendance": "Student Attendance"
+  },
+  "table": {},
+  "studentAdmission": {
+    "title": "Admission Report",
+    "table": {
+      "admissionNo": "Admission No",
+      "studentName": "Student Name",
+      "gender": "Gender",
+      "father": "Father Name",
+      "mobile": "Mobile Number",
+      "doj": "Date of Joining"
+    }
+  },
+  "studentAdmission": {
+    "add": "Add Student Admission",
+    "edit": "Edit Student Admission",
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "title": "Admission Report",
+    "table": {
+      "admissionNo": "Admission No",
+      "studentName": "Student Name",
+      "gender": "Gender",
+      "father": "Father Name",
+      "mobile": "Mobile Number",
+      "doj": "Date of Joining",
+      "accYear": "Academic Year",
+      "scode": "S.Code",
+      "mother": "Mother Name",
+      "guardian": "Guardian",
+      "relation": "Relation",
+      "occupation": "Occupation",
+      "dob": "Date of Birth",
+      "bloodGroup": "Blood Group",
+      "email": "Email",
+      "motherMobile": "Mother Mobile",
+      "houseName": "House Name",
+      "street": "Street",
+      "aadharNo": "Aadhar No",
+      "passportNo": "Passport No",
+      "passportExpiry": "Passport Expiry",
+      "iqamaNo": "Iqama No",
+      "iqamaExpiry": "Iqama Expiry",
+      "fatherIqamaNo": "Father Iqama No",
+      "motherIqamaNo": "Mother Iqama No",
+      "preTcNo": "Pre TC No",
+      "preTcDate": "Pre TC Date",
+      "preTcSchool": "Pre TC School",
+      "tcNumber": "TC Number",
+      "tcDate": "TC Date",
+      "placeOfBirth": "Place of Birth",
+      "dobInWords": "DOB In Words",
+      "busStatus": "Bus",
+      "hostelStatus": "Hostel",
+      "relativeStatus": "Relative",
+      "deformity": "Deformity",
+      "identityMark1": "Identity Mark 1",
+      "identityMark2": "Identity Mark 2",
+      "bankName": "Bank Name",
+      "accountNo": "Account No",
+      "vaccinationDate": "Vaccination Date",
+      "previousClass": "Previous Class",
+      "artsSchool": "Arts School",
+      "artsDistrict": "Arts District",
+      "artsState": "Arts State",
+      "artsNational": "Arts National",
+      "sportsSchool": "Sports School",
+      "sportsDistrict": "Sports District",
+      "sportsState": "Sports State",
+      "sportsNational": "Sports National",
+      "admissionStatus": "Admission Status",
+      "updateDate": "Update Date"
+    },
+    "relation": {
+      "father": "Father",
+      "mother": "Mother",
+      "guardian": "Guardian",
+      "uncle": "Uncle",
+      "aunt": "Aunt",
+      "other": "Other"
+    },
+    "sections": {
+      "academicDetails": "Academic Details",
+      "personalDetails": "Personal Details",
+      "familyDetails": "Family Details",
+      "addressDetails": "Address Details",
+      "previousSchoolDetails": "Previous School Details",
+      "admissionDetails": "Admission Details",
+      "madrassaDetails": "Madrassa Details",
+      "tcDetails": "TC Details",
+      "bankDetails": "Bank Details",
+      "achievementDetails": "Achievement Details",
+      "artsAchievements": "Arts Achievements",
+      "sportsAchievements": "Sports Achievements",
+      "statusDetails": "Status Details"
+    },
+    "form": {
+      "accYear": "Academic Year",
+      "admno": "Admission No",
+      "scode": "Student Code",
+      "section": "Section",
+      "name": "Student Name",
+      "gender": "Gender",
+      "aadharNo": "Aadhar Number",
+      "dob": "Date of Birth",
+      "dobInWords": "DOB in Words",
+      "placeOfBirth": "Place of Birth",
+      "bloodGroup": "Blood Group",
+      "identityMark1": "Identity Mark 1",
+      "identityMark2": "Identity Mark 2",
+      "deformity": "Deformity",
+      "vaccinationDate": "Vaccination Date",
+      "father": "Father Name",
+      "mother": "Mother Name",
+      "guardian": "Guardian Name",
+      "relation": "Relation",
+      "occupation": "Occupation",
+      "motherMobile": "Mother Mobile",
+      "houseName": "House Name",
+      "street": "Street",
+      "place": "Place",
+      "post": "Post",
+      "district": "District",
+      "state": "State",
+      "nationality": "Nationality",
+      "landPhone": "Land Phone",
+      "mobile": "Mobile",
+      "email": "Email",
+      "preTcNo": "Previous TC No",
+      "preTcDate": "Previous TC Date",
+      "preTcSchool": "Previous School",
+      "previousClass": "Previous Class",
+      "doj": "Date of Joining",
+      "religion": "Religion",
+      "category": "Category",
+      "caste": "Caste",
+      "stdOnAdm": "Standard on Admission",
+      "divOnAdm": "Division on Admission",
+      "medium": "Medium",
+      "firstLanguage": "First Language",
+      "secondLanguage": "Second Language",
+      "motherTongue": "Mother Tongue",
+      "concessionType": "Concession Type",
+      "madrassaAdmNo": "Madrassa Admission No",
+      "madrassaStd": "Madrassa Standard",
+      "madrassaDiv": "Madrassa Division",
+      "tcNumber": "TC Number",
+      "tcDate": "TC Date",
+      "tcStd": "TC Standard",
+      "tcDiv": "TC Division",
+      "bankName": "Bank Name",
+      "accountNo": "Account Number",
+      "artsSchool": "Arts School Level",
+      "artsDistrict": "Arts District Level",
+      "artsState": "Arts State Level",
+      "artsNational": "Arts National Level",
+      "sportsSchool": "Sports School Level",
+      "sportsDistrict": "Sports District Level",
+      "sportsState": "Sports State Level",
+      "sportsNational": "Sports National Level",
+      "relativeStatus": "Relative Status",
+      "busStatus": "Bus Status",
+      "hostelStatus": "Hostel Status",
+      "activeStatus": "Active Status"
+    },
+    "validation": {
+      "invalidMobile": "Invalid mobile number",
+      "invalidEmail": "Invalid email address",
+      "invalidAadhar": "Invalid Aadhar number"
+    }
+  },
+  "feeMonthPage": {
+    "title": "Fee Month",
+    "empty": "No fee months found",
+    "table": {
+      "feeMonth": "Fee Month",
+      "orderNo": "Order No",
+      "busMonth": "Bus Month"
+    },
+    "form": {
+      "feeMonth": "Fee Month",
+      "feeMonthPlaceholder": "e.g., April",
+      "orderNo": "Order No",
+      "busMonth": "Bus Month",
+      "busMonthPlaceholder": "e.g., Apr",
+      "status": "Status"
+    },
+    "modal": {
+      "add": "Add Fee Month",
+      "edit": "Edit Fee Month",
+      "view": "View Fee Month"
+    },
+    "toast": {
+      "added": "Fee month added successfully",
+      "updated": "Fee month updated successfully",
+      "deleted": "Fee month deleted successfully",
+      "error": "Something went wrong. Please try again",
+      "fetchError": "Failed to fetch fee months"
+    },
+    "confirm": {
+      "delete": "Delete this fee month?"
+    }
+  },
+  "feeSettingsPage": {
+    "title": "Fee Settings",
+    "empty": "No fee settings found",
+    "table": {
+      "accYear": "Acc Year",
+      "ledgerName": "Ledger Name",
+      "standard": "Standard",
+      "feeMonth": "Fee Month",
+      "amount": "Amount",
+      "dueDate": "Due Date",
+      "status": "Status",
+      "ledgerId": "Ledger ID",
+      "standardId": "Standard ID",
+      "feeMonthId": "Fee Month ID",
+      "startingDate": "Starting Date",
+      "refundable": "Refundable",
+      "newAdmission": "New Admission",
+      "concession": "Concession",
+      "taxType": "Tax Type",
+      "taxName": "Tax",
+      "createdDate": "Created Date",
+      "createdUser": "Created By"
+    },
+    "form": {
+      "accYear": "Acc Year",
+      "standardId": "Class",
+      "feeMonthId": "Fee Month",
+      "ledgerId": "Fee Head",
+      "amount": "Amount",
+      "startingDate": "Starting Date",
+      "dueDate": "Due Date",
+      "refundable": "is Refundable",
+      "newAdmission": "New Admission",
+      "consession": "Allow Concession",
+      "status": "Status",
+      "taxId": "Tax",
+      "taxType": "Tax Type",
+      "FeeType": "Fee Type"
+    },
+    "modal": {
+      "add": "Add Fee Setting",
+      "edit": "Edit Fee Setting",
+      "view": "View Fee Setting"
+    },
+    "toast": {
+      "added": "Fee setting added successfully",
+      "updated": "Fee setting updated successfully",
+      "deleted": "Fee setting deleted successfully",
+      "error": "Something went wrong. Please try again",
+      "fetchError": "Failed to fetch fee settings"
+    },
+    "confirm": {
+      "delete": "Delete this fee setting?"
+    }
+  },
+  "journal": {
+    "title": "Journal Voucher",
+    "form": {
+      "voucherNo": "Voucher No",
+      "voucherCode": "Voucher Code",
+      "suffixPrefix": "Suffix/Prefix",
+      "date": "Date",
+      "narration": "Narration",
+      "totalAmount": "Total Amount",
+      "costCentre": "Cost Centre",
+      "referenceNo": "Reference No",
+      "referenceDate": "Reference Date",
+      "postedStatus": "Posted Status",
+      "postedBy": "Posted By",
+      "postedDate": "Posted Date",
+      "branch": "Branch",
+      "exchangeRate": "Exchange Rate",
+      "exchangeDate": "Exchange Date",
+      "createdUser": "Created User"
+    },
+    "header": {
+      "title": "Voucher Details",
+      "voucherInfo": "Voucher Information",
+      "referenceInfo": "Reference Information",
+      "otherInfo": "Other Information"
+    },
+    "grid": {
+      "journalDetails": "Journal Details",
+      "partyDetails": "Party Details",
+      "addRow": "Add Row",
+      "removeRow": "Remove Row",
+      "ledger": "Ledger",
+      "debit": "Debit",
+      "credit": "Credit",
+      "currency": "Currency",
+      "lineNarration": "Line Narration",
+      "refNo": "Ref No",
+      "costCentre": "Cost Centre",
+      "branch": "Branch",
+      "lineIndex": "Line #"
+    },
+    "party": {
+      "date": "Date",
+      "ledger": "Ledger",
+      "againstVoucherType": "Against Voucher Type",
+      "againstVoucherNo": "Against Voucher No",
+      "referenceType": "Reference Type",
+      "debit": "Debit",
+      "credit": "Credit",
+      "creditPeriod": "Credit Period",
+      "currency": "Currency",
+      "referenceNo": "Reference No",
+      "billAmount": "Bill Amount"
+    },
+    "summary": {
+      "total": "Total Vouchers",
+      "draft": "Draft",
+      "posted": "Posted",
+      "cancelled": "Cancelled",
+      "totalAmount": "Total Amount",
+      "totalDebit": "Total Debit",
+      "totalCredit": "Total Credit",
+      "difference": "Difference"
+    },
+    "table": {
+      "voucherNo": "Voucher No",
+      "voucherCode": "Voucher Code",
+      "date": "Date",
+      "narration": "Narration",
+      "totalAmount": "Total Amount",
+      "referenceNo": "Ref No",
+      "status": "Status"
+    },
+    "empty": "No journal vouchers found",
+    "validation": {
+      "dateRequired": "Date is required",
+      "voucherCodeRequired": "Voucher code is required",
+      "ledgerRequired": "Ledger is required",
+      "amountRequired": "Enter debit or credit amount",
+      "balanceMismatch": "Total Debit must equal Total Credit",
+      "partyLedgerRequired": "Party ledger is required",
+      "partyAmountRequired": "Enter party debit or credit amount"
+    },
+    "placeholder": {
+      "searchVouchers": "Search vouchers...",
+      "selectLedger": "Select Ledger",
+      "selectCostCentre": "Select Cost Centre",
+      "selectBranch": "Select Branch",
+      "selectCurrency": "Select Currency",
+      "selectSuffixPrefix": "Select Suffix/Prefix",
+      "selectVoucherType": "Select Voucher Type",
+      "selectReferenceType": "Select Reference Type",
+      "selectStatus": "Select Status",
+      "enterNarration": "Enter narration...",
+      "enterRefNo": "Enter reference no...",
+      "enterAmount": "0.00",
+      "enterVoucherCode": "Enter voucher code"
+    }
+  },
+  "receipt": {
+    "header": {
+      "voucherCode": "Voucher Code",
+      "date": "Date",
+      "voucherNo": "Voucher No",
+      "ledger": "Cash/Bank Account",
+      "referenceNo": "Reference No",
+      "referenceDate": "Reference Date",
+      "narration": "Narration"
+    },
+    "grid": {
+      "ledger": "Ledger",
+      "amount": "Amount",
+      "narration": "Narration",
+      "chequeNo": "Cheque No",
+      "chequeDate": "Cheque Date",
+      "totalAmount": "Total Amount",
+      "addRow": "Add Row"
+    },
+    "table": {
+      "voucherNo": "Voucher No",
+      "voucherCode": "Voucher Code",
+      "date": "Date",
+      "narration": "Narration",
+      "totalAmount": "Total Amount",
+      "referenceNo": "Ref No",
+      "status": "Status"
+    },
+    "messages": {
+      "created": "Receipt Voucher created successfully",
+      "updated": "Receipt Voucher updated successfully",
+      "deleted": "Receipt Voucher deleted successfully",
+      "notFound": "Receipt Voucher not found"
+    },
+    "empty": "No receipt vouchers found"
+  },
+  "payment": {
+    "title": "Payment Voucher",
+    "newTitle": "New Payment Voucher",
+    "editTitle": "Edit Payment Voucher",
+    "listTitle": "Payment Voucher List",
+    "empty": "No payment vouchers found",
+    "header": {
+      "voucherCode": "Voucher Code",
+      "voucherNo": "Voucher No",
+      "date": "Date",
+      "cashBankAccount": "Cash/Bank Account",
+      "referenceNo": "Reference No",
+      "referenceDate": "Reference Date",
+      "narration": "Narration",
+      "suffixPrefix": "Suffix Prefix",
+      "costCentre": "Cost Centre",
+      "branch": "Branch",
+      "postedStatus": "Posted Status",
+      "exchangeRate": "Exchange Rate",
+      "exchangeDate": "Exchange Date"
+    },
+    "details": {
+      "title": "Payment Details",
+      "slNo": "#",
+      "ledger": "Ledger",
+      "amount": "Amount",
+      "narration": "Narration",
+      "chequeNo": "Cheque No",
+      "chequeDate": "Cheque Date",
+      "currency": "Currency",
+      "addRow": "Add Row",
+      "removeRow": "Remove Row"
+    },
+    "party": {
+      "title": "Party Details",
+      "slNo": "#",
+      "date": "Date",
+      "againstVoucherType": "Against Voucher Type",
+      "againstVoucherNo": "Against Voucher No",
+      "referenceType": "Reference Type",
+      "referenceNo": "Reference No",
+      "amount": "Amount",
+      "billAmount": "Bill Amount",
+      "creditPeriod": "Credit Period",
+      "addRow": "Add Party Row",
+      "removeRow": "Remove Row",
+      "emptyMessage": "No party details added. Click \"Add Party Row\" to add one."
+    },
+    "totals": {
+      "totalAmount": "Total Amount",
+      "valid": "Valid"
+    },
+    "table": {
+      "slNo": "Sl.No",
+      "voucherNo": "Voucher No",
+      "voucherCode": "Voucher Code",
+      "date": "Date",
+      "narration": "Narration",
+      "totalAmount": "Total Amount",
+      "postedStatus": "Status",
+      "referenceNo": "Reference No"
+    },
+    "placeholders": {
+      "voucherCode": "e.g. P001",
+      "voucherNo": "Auto",
+      "selectCashBank": "Select cash/bank account",
+      "loading": "Loading...",
+      "referenceNo": "REF-001",
+      "narration": "Enter payment narration...",
+      "selectLedger": "Select",
+      "amount": "0.00",
+      "detailNarration": "Narration",
+      "chequeNo": "CHK001",
+      "againstVoucherNo": "SI-001",
+      "selectType": "Select type",
+      "selectRefType": "Select",
+      "creditPeriod": "0",
+      "search": "Search payment vouchers..."
+    },
+    "validation": {
+      "dateRequired": "Date is required",
+      "voucherCodeRequired": "Voucher code is required",
+      "cashBankRequired": "Cash/Bank account is required",
+      "ledgerRequired": "Ledger is required",
+      "amountRequired": "Amount is required",
+      "partyAmountRequired": "Amount is required",
+      "totalAmountZero": "Total amount must be greater than zero"
+    },
+    "messages": {
+      "createSuccess": "Payment Voucher created successfully",
+      "updateSuccess": "Payment Voucher updated successfully",
+      "deleteSuccess": "Payment Voucher deleted successfully",
+      "fetchError": "Failed to load Payment Voucher data",
+      "fetchListError": "Failed to load payment vouchers",
+      "saveError": "Save failed. Please try again.",
+      "deleteError": "Delete failed",
+      "ledgerFetchError": "Failed to load ledger accounts",
+      "deleteConfirmTitle": "Are you sure?",
+      "deleteConfirmText": "Delete Payment Voucher #{{voucherNo}}?"
+    },
+    "actions": {
+      "save": "Save",
+      "update": "Update",
+      "saving": "Saving...",
+      "updating": "Updating...",
+      "reset": "Reset",
+      "list": "List",
+      "new": "New",
+      "refresh": "Refresh",
+      "edit": "Edit",
+      "delete": "Delete",
+      "cancel": "Cancel"
+    },
+    "againstVoucherTypes": {
+      "salesInvoice": "Sales Invoice",
+      "purchaseInvoice": "Purchase Invoice",
+      "journalVoucher": "Journal Voucher",
+      "debitNote": "Debit Note",
+      "creditNote": "Credit Note"
+    },
+    "referenceTypes": {
+      "againstInvoice": "Against Invoice",
+      "advance": "Advance",
+      "onAccount": "On Account",
+      "newReference": "New Reference"
+    },
+    "postedStatuses": {
+      "draft": "Draft",
+      "posted": "Posted",
+      "cancelled": "Cancelled"
+    }
+  },
+  "contra": {
+    "title": "Contra Voucher",
+    "new": "New Contra Voucher",
+    "edit": "Edit Contra Voucher",
+    "list": "Contra Voucher List",
+    "empty": "No contra vouchers found",
+    "form": {
+      "voucherCode": "Voucher Code",
+      "voucherNo": "Voucher No",
+      "date": "Date",
+      "cashBankAccount": "Cash/Bank Account",
+      "type": "Type",
+      "narration": "Narration",
+      "costCentre": "Cost Centre",
+      "postedStatus": "Posted Status",
+      "exchangeRate": "Exchange Rate",
+      "exchangeDate": "Exchange Date",
+      "totalAmount": "Total Amount"
+    },
+    "table": {
+      "slNo": "Sl.No",
+      "voucherNo": "Voucher No",
+      "voucherCode": "Voucher Code",
+      "date": "Date",
+      "type": "Type",
+      "cashBankAccount": "Cash/Bank Account",
+      "narration": "Narration",
+      "totalAmount": "Total Amount",
+      "actions": "Actions",
+      "ledger": "Cash/Bank Ledger",
+      "amount": "Amount",
+      "chequeNo": "Cheque No",
+      "chequeDate": "Cheque Date"
+    },
+    "type": {
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal"
+    },
+    "status": {
+      "draft": "Draft",
+      "posted": "Posted",
+      "cancelled": "Cancelled"
+    },
+    "messages": {
+      "createSuccess": "Contra Voucher created successfully",
+      "updateSuccess": "Contra Voucher updated successfully",
+      "deleteSuccess": "Contra Voucher deleted successfully",
+      "deleteConfirm": "Are you sure you want to delete this contra voucher?",
+      "loadError": "Failed to load contra voucher data",
+      "saveError": "Failed to save contra voucher",
+      "deleteError": "Failed to delete contra voucher"
+    },
+    "validation": {
+      "dateRequired": "Date is required",
+      "voucherCodeRequired": "Voucher code is required",
+      "ledgerRequired": "Cash/Bank account is required",
+      "typeRequired": "Type is required",
+      "amountRequired": "Amount is required",
+      "totalAmountInvalid": "Total amount must be greater than zero",
+      "detailLedgerRequired": "Cash/Bank ledger is required for detail row",
+      "detailAmountRequired": "Amount is required for detail row"
+    },
+    "placeholders": {
+      "voucherCode": "e.g. C001",
+      "selectCashBank": "Select cash/bank account",
+      "selectType": "Select type",
+      "selectCostCentre": "Select cost centre",
+      "selectStatus": "Select status",
+      "enterNarration": "Enter contra narration...",
+      "chequeNo": "CHK001",
+      "amount": "0.00",
+      "loading": "Loading..."
+    },
+    "actions": {
+      "addRow": "Add Row",
+      "removeRow": "Remove Row",
+      "save": "Save",
+      "update": "Update",
+      "reset": "Reset",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "edit": "Edit",
+      "new": "New",
+      "refresh": "Refresh",
+      "search": "Search"
+    },
+    "details": {
+      "title": "Contra Details",
+      "addRow": "Add Detail Row",
+      "removeRow": "Remove this row"
+    },
+    "totals": {
+      "totalAmount": "Total Amount",
+      "valid": "Valid"
+    }
+  },
+  "payable": {
+    "title": "Payable Voucher",
+    "new": "New Payable Voucher",
+    "edit": "Edit Payable Voucher",
+    "list": "Payable Voucher List",
+    "empty": "No payable vouchers found",
+    "form": {
+      "voucherCode": "Voucher Code",
+      "voucherNo": "Voucher No",
+      "date": "Date",
+      "ledgerAccount": "Ledger Account",
+      "partyName": "Party Name",
+      "partyAddress": "Party Address",
+      "partyPhone": "Party Phone",
+      "partyVatNo": "Party VAT/GST No",
+      "narration": "Narration",
+      "totalTax": "Total Tax",
+      "totalAmount": "Total Amount",
+      "costCentre": "Cost Centre",
+      "referenceNo": "Reference No",
+      "referenceDate": "Reference Date",
+      "paymentMode": "Payment Mode",
+      "cashLedger": "Cash Ledger",
+      "cashAmount": "Cash Amount",
+      "cashRefNo": "Cash Reference No",
+      "bankLedger": "Bank Ledger",
+      "bankAmount": "Bank Amount",
+      "bankRefNo": "Bank Reference No",
+      "billBalance": "Bill Balance",
+      "taxType": "Tax Type",
+      "employee": "Employee",
+      "postedStatus": "Posted Status",
+      "exchangeRate": "Exchange Rate",
+      "exchangeDate": "Exchange Date",
+      "vatLedger": "VAT Ledger"
+    },
+    "table": {
+      "slNo": "Sl.No",
+      "voucherNo": "Voucher No",
+      "voucherCode": "Voucher Code",
+      "date": "Date",
+      "partyName": "Party Name",
+      "paymentMode": "Payment Mode",
+      "totalTax": "Total Tax",
+      "totalAmount": "Total Amount",
+      "billBalance": "Bill Balance",
+      "actions": "Actions",
+      "ledger": "Ledger",
+      "grossAmount": "Gross Amount",
+      "discountPercentage": "Discount %",
+      "netAmount": "Net Amount",
+      "taxType": "Tax Type",
+      "tax": "Tax",
+      "taxAmount": "Tax Amount",
+      "amount": "Amount",
+      "narration": "Narration",
+      "chequeNo": "Cheque No",
+      "chequeDate": "Cheque Date"
+    },
+    "paymentMode": {
+      "cash": "Cash",
+      "bank": "Bank",
+      "both": "Both"
+    },
+    "taxType": {
+      "gst": "GST",
+      "vat": "VAT",
+      "none": "None"
+    },
+    "status": {
+      "draft": "Draft",
+      "posted": "Posted",
+      "cancelled": "Cancelled"
+    },
+    "sections": {
+      "basicInfo": "Basic Information",
+      "partyInfo": "Party Information",
+      "paymentInfo": "Payment Information",
+      "additionalInfo": "Additional Information",
+      "details": "Payable Details"
+    },
+    "messages": {
+      "createSuccess": "Payable Voucher created successfully",
+      "updateSuccess": "Payable Voucher updated successfully",
+      "deleteSuccess": "Payable Voucher deleted successfully",
+      "deleteConfirm": "Are you sure you want to delete this payable voucher?",
+      "loadError": "Failed to load payable voucher data",
+      "saveError": "Failed to save payable voucher",
+      "deleteError": "Failed to delete payable voucher",
+      "saving": "Saving payable voucher...",
+      "updating": "Updating payable voucher...",
+      "loading": "Loading payable voucher..."
+    },
+    "validation": {
+      "dateRequired": "Date is required",
+      "voucherCodeRequired": "Voucher code is required",
+      "ledgerRequired": "Ledger account is required",
+      "partyNameRequired": "Party name is required",
+      "partyPhoneInvalid": "Invalid phone number",
+      "partyVatInvalid": "Invalid VAT/GST number",
+      "paymentModeRequired": "Payment mode is required",
+      "cashLedgerRequired": "Cash ledger is required when payment mode is Cash or Both",
+      "cashAmountRequired": "Cash amount is required when payment mode is Cash or Both",
+      "bankLedgerRequired": "Bank ledger is required when payment mode is Bank or Both",
+      "bankAmountRequired": "Bank amount is required when payment mode is Bank or Both",
+      "grossAmountRequired": "Gross amount is required",
+      "discountInvalid": "Discount percentage must be between 0 and 100",
+      "taxRequired": "Tax is required",
+      "totalAmountInvalid": "Total amount must be greater than zero",
+      "detailLedgerRequired": "Ledger is required for detail row",
+      "detailAmountRequired": "Amount is required for detail row",
+      "exchangeRateInvalid": "Exchange rate must be greater than zero"
+    },
+    "placeholders": {
+      "voucherCode": "e.g. PAY001",
+      "selectLedger": "Select ledger account",
+      "partyName": "Enter party name",
+      "partyAddress": "Enter address",
+      "partyPhone": "Enter phone number",
+      "partyVat": "Enter VAT/GST number",
+      "selectPaymentMode": "Select payment mode",
+      "selectCashLedger": "Select cash ledger",
+      "cashAmount": "0.00",
+      "cashRefNo": "CASH-001",
+      "selectBankLedger": "Select bank ledger",
+      "bankAmount": "0.00",
+      "bankRefNo": "BNK-001",
+      "selectTaxType": "Select tax type",
+      "selectTax": "Select tax",
+      "selectEmployee": "Select employee",
+      "selectCostCentre": "Select cost centre",
+      "selectStatus": "Select status",
+      "enterNarration": "Enter narration...",
+      "referenceNo": "REF-001",
+      "chequeNo": "CHK001",
+      "grossAmount": "0.00",
+      "discount": "0",
+      "loading": "Loading...",
+      "auto": "Auto"
+    },
+    "actions": {
+      "addRow": "Add Row",
+      "removeRow": "Remove Row",
+      "save": "Save",
+      "update": "Update",
+      "reset": "Reset",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "edit": "Edit",
+      "new": "New",
+      "refresh": "Refresh",
+      "search": "Search",
+      "view": "View"
+    },
+    "details": {
+      "title": "Payable Details",
+      "addRow": "Add Detail Row",
+      "removeRow": "Remove this row",
+      "calculations": "Calculations",
+      "autoCalculated": "Auto Calculated"
+    },
+    "totals": {
+      "totalTax": "Total Tax",
+      "totalAmount": "Total Amount",
+      "billBalance": "Bill Balance",
+      "cashPaid": "Cash Paid",
+      "bankPaid": "Bank Paid",
+      "balance": "Balance",
+      "valid": "Valid"
+    },
+    "hints": {
+      "grossAmount": "Enter the gross amount before discount",
+      "discount": "Enter discount percentage (0-100)",
+      "netAmount": "Automatically calculated: Gross Amount - Discount",
+      "taxAmount": "Automatically calculated based on selected tax",
+      "amount": "Final amount: Net Amount + Tax Amount",
+      "billBalance": "Automatically calculated: Total - (Cash + Bank)",
+      "paymentMode": "Select how payment will be made",
+      "cashFields": "Cash fields shown when mode is Cash or Both",
+      "bankFields": "Bank fields shown when mode is Bank or Both"
+    },
+    "info": {
+      "calculationFormula": "Net = Gross - (Gross × Discount%)",
+      "taxFormula": "Tax = Net × Tax%",
+      "amountFormula": "Amount = Net + Tax",
+      "balanceFormula": "Balance = Total - (Cash + Bank)",
+      "autoSave": "Form auto-saves calculations"
+    }
+  },
+  "receivable": {
+    "title": "Receivable Voucher",
+    "subtitle": "Manage customer receivables and payments",
+    "form": {
+      "header": {
+        "basicInformation": "Basic Information",
+        "partyInformation": "Party Information",
+        "paymentInformation": "Payment Information",
+        "additionalInformation": "Additional Information",
+        "narration": "Narration"
+      },
+      "fields": {
+        "voucherCode": "Voucher Code",
+        "date": "Date",
+        "ledgerAccount": "Ledger Account",
+        "partyName": "Party Name",
+        "partyPhone": "Party Phone",
+        "partyVatGstNo": "Party VAT/GST No",
+        "partyAddress": "Party Address",
+        "paymentMode": "Payment Mode",
+        "cashLedger": "Cash Ledger",
+        "cashAmount": "Cash Amount",
+        "cashRefNo": "Cash Reference No",
+        "bankLedger": "Bank Ledger",
+        "bankAmount": "Bank Amount",
+        "bankRefNo": "Bank Reference No",
+        "billBalance": "Bill Balance",
+        "referenceNo": "Reference No",
+        "referenceDate": "Reference Date",
+        "taxType": "Tax Type",
+        "employee": "Employee",
+        "costCentre": "Cost Centre",
+        "postedStatus": "Posted Status",
+        "exchangeRate": "Exchange Rate",
+        "exchangeDate": "Exchange Date"
+      },
+      "footerSection": {
+        "tabs": {
+          "paymentMode": "Payment Mode",
+          "otherDetails": "Other Details"
+        },
+        "paymentMode": {
+          "label": "Payment Mode",
+          "cash": "Cash",
+          "bank": "Bank",
+          "credit": "Credit",
+          "cashLabel": "Cash",
+          "bankLabel": "Bank",
+          "paidAmount": "Paid Amount",
+          "reference": "Reference",
+          "balance": "Balance",
+          "balanceError": "Bill balance amount error"
+        },
+        "otherDetails": {
+          "additionalCost": "Additional Cost",
+          "billDiscount": "Bill Discount",
+          "roundOff": "Round Off",
+          "credit": "Credit",
+          "debit": "Debit"
+        },
+        "paymentSummary": {
+          "totalAmount": "Total Amount",
+          "totalTax": "Total Tax",
+          "grandTotal": "Grand Total",
+          "remarkPlaceHolder": "Remark"
+        }
+      }
+    },
+    "grid": {
+      "title": "Receivable Details",
+      "tableHeaders": {
+        "slNo": "Sl.No",
+        "ledger": "Ledger",
+        "grossAmount": "Gross Amount",
+        "discountPercent": "Discount %",
+        "netAmount": "Net Amount",
+        "taxType": "Tax Type",
+        "tax": "Tax",
+        "taxAmount": "Tax Amount",
+        "amount": "Amount",
+        "narration": "Narration",
+        "chequeNo": "Cheque No",
+        "chequeDate": "Cheque Date",
+        "action": "Action"
+      },
+      "totals": {
+        "totalTax": "Total Tax",
+        "totalAmount": "Total Amount",
+        "valid": "Valid"
+      },
+      "buttons": {
+        "addRow": "Add Row",
+        "removeRow": "Remove Row"
+      }
+    },
+    "table": {
+      "voucherNo": "Voucher No",
+      "voucherCode": "Voucher Code",
+      "date": "Date",
+      "partyName": "Party Name",
+      "paymentMode": "Payment Mode",
+      "totalTax": "Total Tax",
+      "totalAmount": "Total Amount",
+      "billBalance": "Bill Balance"
+    },
+    "empty": "No receivable vouchers found",
+    "actions": {
+      "new": "New Receivable Voucher",
+      "edit": "Edit",
+      "delete": "Delete",
+      "save": "Save",
+      "update": "Update",
+      "reset": "Reset",
+      "refresh": "Refresh"
+    },
+    "messages": {
+      "createSuccess": "Receivable Voucher created successfully",
+      "updateSuccess": "Receivable Voucher updated successfully",
+      "deleteSuccess": "Receivable Voucher deleted successfully",
+      "deleteFailed": "Failed to delete receivable voucher",
+      "loadFailed": "Failed to load receivable vouchers",
+      "saveFailed": "Failed to save receivable voucher",
+      "createError": "Error creating receivable voucher",
+      "updateError": "Error updating receivable voucher"
+    },
+    "validation": {
+      "voucherCodeRequired": "Voucher code is required",
+      "dateRequired": "Date is required",
+      "ledgerRequired": "Ledger account is required",
+      "partyNameRequired": "Party name is required",
+      "cashLedgerRequired": "Cash ledger is required",
+      "cashAmountRequired": "Cash amount is required",
+      "bankLedgerRequired": "Bank ledger is required",
+      "bankAmountRequired": "Bank amount is required",
+      "grossAmountRequired": "Gross amount is required",
+      "ledgerInDetailRequired": "Ledger is required in detail row",
+      "totalAmountMustBeGreater": "Total amount must be greater than zero"
+    },
+    "confirm": {
+      "deleteTitle": "Are you sure?",
+      "deleteMessage": "Delete Receivable Voucher"
+    },
+    "search": {
+      "placeholder": "Search receivable vouchers..."
+    }
+  },
+  "complaintRegisterPage": {
+    "toast": {
+      "fetchError": "Failed to fetch complaints",
+      "added": "Complaint added successfully",
+      "updated": "Complaint updated successfully",
+      "deleted": "Complaint deleted successfully",
+      "error": "Something went wrong"
+    },
+    "confirm": {
+      "delete": "Are you sure you want to delete this complaint?"
+    },
+    "table": {
+      "slNo": "Sl.No",
+      "name": "Name",
+      "phone": "Phone",
+      "category": "Category",
+      "complaint": "Complaint",
+      "priority": "Priority",
+      "assignedTo": "Assigned To",
+      "status": "Status",
+      "remarks": "Remarks"
+    },
+    "form": {
+      "name": "Name",
+      "phone": "Phone",
+      "category": "Category",
+      "complaint": "Complaint",
+      "priority": "Priority",
+      "assignedTo": "Assigned To",
+      "status": "Status",
+      "remarks": "Remarks"
+    },
+    "modal": {
+      "add": "Add Complaint",
+      "edit": "Edit Complaint",
+      "view": "View Complaint"
+    },
+    "validation": {
+      "nameRequired": "Name is required",
+      "phoneRequired": "Phone is required",
+      "categoryRequired": "Category is required",
+      "complaintRequired": "Complaint is required"
+    },
+    "search": "Search...",
+    "actions": {
+      "new": "New",
+      "delete": "Delete",
+      "close": "Close"
+    },
+    "confirm_title": "Are you sure?",
+    "empty": "No complaints found"
+  },
+  "currencyPage": {
+    "title": "Currency",
+    "empty": "No currencies found",
+    "table": {
+      "symbol": "Symbol",
+      "name": "Currency Name",
+      "subunit": "Subunit",
+      "decimals": "Decimal Places",
+      "narration": "Narration"
+    },
+    "form": {
+      "symbol": "Currency Symbol",
+      "name": "Currency Name",
+      "subunit": "Subunit Name",
+      "decimals": "No. of Decimal Places",
+      "narration": "Narration"
+    },
+    "modal": {
+      "add": "Add Currency",
+      "edit": "Edit Currency",
+      "view": "View Currency"
+    },
+    "toast": {
+      "added": "Currency added successfully",
+      "updated": "Currency updated successfully",
+      "deleted": "Currency deleted successfully",
+      "error": "Something went wrong. Please try again"
+    },
+    "confirm": {
+      "delete": "Are you sure you want to delete this currency?"
+    }
+  },
+  "currencyConversionPage": {
+    "title": "Currency Conversion",
+    "empty": "No conversions found",
+    "confirm": {
+      "delete": "Are you sure you want to delete this conversion?"
+    },
+    "toast": {
+      "added": "Currency conversion added successfully",
+      "updated": "Currency conversion updated successfully",
+      "deleted": "Currency conversion deleted successfully",
+      "error": "Something went wrong"
+    },
+    "table": {
+      "currency": "Currency",
+      "date": "Date",
+      "rate": "Rate",
+      "narration": "Narration"
+    },
+    "form": {
+      "currency": "Currency",
+      "selectCurrency": "Select currency",
+      "date": "Date",
+      "rate": "Rate",
+      "narration": "Narration"
+    },
+    "modal": {
+      "add": "Add Currency Conversion",
+      "edit": "Edit Currency Conversion",
+      "view": "View Currency Conversion"
+    }
+  },
+  "generalReminderPage": {
+    "title": "General Reminder",
+    "empty": "No reminders found",
+    "form": {
+      "addTitle": "Add General Reminder",
+      "editTitle": "Edit General Reminder",
+      "title": "Title",
+      "description": "Description",
+      "allDay": "All Day",
+      "startDate": "Start Date",
+      "startTime": "Start Time",
+      "endDate": "End Date",
+      "endTime": "End Time",
+      "recurrence": "Recurrence",
+      "reminderBefore": "Reminder Before (mins)",
+      "reminderBeforePlaceholder": "e.g. 30",
+      "priority": "Priority",
+      "status": "Status"
+    },
+    "table": {
+      "title": "Title",
+      "startDate": "Start Date",
+      "startTime": "Start Time",
+      "endDate": "End Date",
+      "endTime": "End Time",
+      "priority": "Priority",
+      "status": "Status"
+    },
+    "recurrence": {
+      "none": "None",
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "yearly": "Yearly"
+    },
+    "priority": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "status": {
+      "pending": "Pending",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "confirm": {
+      "delete": "Are you sure you want to delete this reminder?"
+    },
+    "toast": {
+      "added": "Reminder added successfully",
+      "updated": "Reminder updated successfully",
+      "deleted": "Reminder deleted successfully",
+      "error": "Something went wrong. Please try again."
+    },
+    "validation": {
+      "endDateBeforeStart": "End date cannot be before start date"
+    }
+  },
+  "financialYearPage": {
+    "title": "Financial Year",
+    "empty": "No financial years found.",
+    "table": {
+      "fromDate": "From Date",
+      "toDate": "To Date",
+      "status": "Status"
+    },
+    "form": {
+      "fromDate": "From Date",
+      "toDate": "To Date",
+      "status": "Status"
+    },
+    "modal": {
+      "add": "Add Financial Year",
+      "edit": "Edit Financial Year",
+      "view": "View Financial Year"
+    },
+    "status": {
+      "open": "Open",
+      "closed": "Closed"
+    },
+    "actions": {
+      "activate": "Activate",
+      "close": "Close Year"
+    },
+    "confirm": {
+      "delete": "Are you sure you want to delete this financial year?",
+      "toggle": "Are you sure you want to mark this year as {{status}}?"
+    },
+    "toast": {
+      "added": "Financial year added successfully.",
+      "updated": "Financial year updated successfully.",
+      "deleted": "Financial year deleted successfully.",
+      "toggled": "Financial year marked as {{status}} successfully.",
+      "error": "Something went wrong. Please try again."
+    },
+    "validation": {
+      "toDateAfterFromDate": "To Date must be after From Date."
+    }
+  },
+  "studentHolidayRegisterPage": {
+    "title": "Student Holiday Register",
+    "empty": "No holidays found",
+    "table": {
+      "holidayName": "Holiday Name",
+      "date": "Date",
+      "narration": "Narration"
+    },
+    "form": {
+      "holidayName": "Holiday Name",
+      "date": "Date",
+      "narration": "Narration"
+    },
+    "modal": {
+      "add": "Add Holiday",
+      "edit": "Edit Holiday",
+      "view": "View Holiday"
+    },
+    "toast": {
+      "added": "Holiday added successfully",
+      "updated": "Holiday updated successfully",
+      "deleted": "Holiday deleted successfully",
+      "error": "Something went wrong. Please try again"
+    },
+    "confirm": {
+      "delete": "Are you sure you want to delete this holiday?"
+    }
+  },
+  "suffixPrefixPage": {
+    "title": "Suffix Prefix",
+    "empty": "No suffix prefix records found",
+    "table": {
+      "yearId": "Year",
+      "voucherType": "Voucher Type",
+      "prefix": "Prefix",
+      "suffix": "Suffix",
+      "startIndex": "Start Index",
+      "addWithZero": "Add With Zero",
+      "noOfZero": "No Of Zeros"
+    },
+    "form": {
+      "yearId": "Academic Year",
+      "voucherType": "Voucher Type",
+      "prefix": "Prefix",
+      "suffix": "Suffix",
+      "startIndex": "Start Index",
+      "addWithZero": "Add With Zero",
+      "noOfZero": "Number Of Zeros"
+    },
+    "modal": {
+      "add": "Add Suffix Prefix",
+      "edit": "Edit Suffix Prefix",
+      "view": "View Suffix Prefix"
+    },
+    "toast": {
+      "added": "Suffix Prefix added successfully",
+      "updated": "Suffix Prefix updated successfully",
+      "deleted": "Suffix Prefix deleted successfully",
+      "error": "Something went wrong. Please try again"
+    },
+    "confirm": {
+      "delete": "Are you sure you want to delete this suffix prefix?"
+    }
+  },
+  "staffHolidayRegisterPage": {
+    "title": "Staff Holiday Register",
+    "empty": "No staff holiday records found",
+    "table": {
+      "holidayName": "Holiday Name",
+      "date": "Date",
+      "narration": "Narration"
+    },
+    "form": {
+      "holidayName": "Holiday Name",
+      "date": "Date",
+      "narration": "Narration"
+    },
+    "modal": {
+      "add": "Add Staff Holiday",
+      "edit": "Edit Staff Holiday",
+      "view": "View Staff Holiday"
+    },
+    "toast": {
+      "added": "Staff Holiday added successfully",
+      "updated": "Staff Holiday updated successfully",
+      "deleted": "Staff Holiday deleted successfully",
+      "error": "Something went wrong. Please try again"
+    },
+    "confirm": {
+      "delete": "Are you sure you want to delete this staff holiday?"
+    }
+  },
+  "salaryAdvancePaymentPage": {
+    "title": "Salary Advance Payment",
+    "empty": "No advance payment records found",
+    "table": {
+      "advanceNo": "Advance No",
+      "date": "Date",
+      "amount": "Amount",
+      "month": "Month",
+      "narration": "Narration"
+    },
+    "form": {
+      "advanceNo": "Advance No",
+      "date": "Date",
+      "month": "Month",
+      "employeeId": "Employee",
+      "ledgerId": "Bank/Cash",
+      "amount": "Amount",
+      "suffixPrefixId": "Suffix Prefix",
+      "chequeNo": "Cheque No",
+      "chequeDate": "Cheque Date",
+      "narration": "Narration"
+    },
+    "modal": {
+      "add": "Add Advance Payment",
+      "edit": "Edit Advance Payment",
+      "view": "View Advance Payment"
+    },
+    "toast": {
+  "added": "Advance payment added successfully",
+  "updated": "Advance payment updated successfully",
+  "deleted": "Advance payment deleted successfully",
+  "error": "Something went wrong. Please try again"
+},
+    "confirm": {
+      "delete": "Are you sure you want to delete this advance payment?"
+    }
+  },
+  
+  "libraryBooksPage": {
+    "title": "Library Books",
+    "empty": "No books found.",
+ 
+    "form": {
+      "addTitle": "Add Book",
+      "editTitle": "Edit Book",
+      "bookCode": "Book Code",
+      "bookTitle": "Book Title",
+      "author": "Author",
+      "jointAuthors": "Joint Authors",
+      "language": "Language",
+      "category": "Category",
+      "publisher": "Publisher",
+      "purchaseRate": "Purchase Rate",
+      "isbn": "ISBN",
+      "volume": "Volume",
+      "edition": "Edition",
+      "classNo": "Class No",
+      "cd": "CD Available",
+      "publishingYear": "Publishing Year",
+      "reference": "Reference",
+      "noOfCopies": "No. of Copies",
+      "rackPosition": "Rack Position",
+      "remarks": "Remarks",
+      "activeStatus": "Active",
+      "bookDetails": "Book Copy Details",
+      "bookNo": "Book No",
+      "issuedStatus": "Issued",
+      "addRow": "Add Row"
+    },
+ 
+    "table": {
+      "bookCode": "Book Code",
+      "bookTitle": "Book Title",
+      "edition": "Edition",
+      "publishingYear": "Publishing Year",
+      "noOfCopies": "Copies",
+      "purchaseRate": "Purchase Rate",
+      "authorName":"Author Name",
+      "publisherName":"Publisher Name",
+      "categoryName":"Category Name",
+      "status": "Status",
+      "jointAuthors": "Joint Authors",
+"language": "Language",
+"isbn": "ISBN",
+"volume": "Volume",
+"classNo": "Class No",
+"cd": "CD",
+"reference": "Reference",
+"rackPosition": "Rack Position",
+"remarks": "Remarks"
+    },
+ 
+    "confirm": {
+      "delete": "Are you sure you want to delete this book?"
+    },
+ 
+    "toast": {
+      "added": "Book added successfully.",
+      "updated": "Book updated successfully.",
+      "deleted": "Book deleted successfully.",
+      "error": "Something went wrong. Please try again."
+    }
+  },
+  "libraryPublisherPage": {
+    "title": "Library Publishers",
+    "empty": "No publishers found.",
+ 
+    "form": {
+      "addTitle": "Add Publisher",
+      "editTitle": "Edit Publisher",
+      "publisherName": "Publisher Name",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "narration": "Narration"
+    },
+ 
+    "table": {
+      "publisherName": "Publisher Name",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "narration": "Narration"
+    },
+ 
+    "validation": {
+      "invalidPhone": "Enter a valid phone number (7–15 digits).",
+      "invalidEmail": "Enter a valid email address."
+    },
+ 
+    "confirm": {
+      "delete": "Are you sure you want to delete this publisher?"
+    },
+ 
+    "toast": {
+      "added": "Publisher added successfully.",
+      "updated": "Publisher updated successfully.",
+      "deleted": "Publisher deleted successfully.",
+      "error": "Something went wrong. Please try again."
+    }
+  },
+  "userGroupPage": {
+    "title": "User Groups",
+    "empty": "No user groups found",
+    "table": {
+      "name": "Group Name",
+      "status": "Status"
+    },
+    "form": {
+      "name": "Group Name",
+      "status": "Status"
+    },
+    "modal": {
+      "add": "Add User Group",
+      "edit": "Edit User Group",
+      "view": "View User Group"
+    },
+    "confirm": {
+      "delete": "Are you sure you want to delete this user group?"
+    },
+    "toast": {
+      "added": "User group added",
+      "updated": "User group updated",
+      "deleted": "User group deleted",
+      "statusToggled": "Status updated",
+      "error": "Something went wrong"
+    }
+  },
+  "userPage": {
+    "title": "Users",
+    "empty": "No users found",
+    "table": {
+      "username": "Username",
+      "name": "Full Name",
+      "employee": "Employee",
+      "userGroup": "User Group",
+      "status": "Status"
+    },
+    "form": {
+      "username": "Username",
+      "password": "Password",
+      "name": "Full Name",
+      "employee": "Employee",
+      "userGroup": "User Group",
+      "status": "Status"
+    },
+    "modal": {
+      "add": "Add User",
+      "edit": "Edit User",
+      "view": "View User"
+    },
+    "toast": {
+      "added": "User added successfully",
+      "updated": "User updated successfully",
+      "deleted": "User deleted successfully",
+      "error": "Something went wrong"
+    },
+    "confirm": {
+      "delete": "Are you sure you want to delete this user?"
+    }
+  },
+  
+  "staffattendance": {
+    "title": "Staff Attendance",
+    "addTitle": "Add Staff Attendance",
+    "editTitle": "Edit Staff Attendance",
+    "date": "Date",
+    "branchId": "Branch ID",
+    "narration": "Narration",
+    "employeeDetails": "Employee Attendance Details",
+    "addEmployee": "Add Employee",
+    "noEmployees": "No employees added yet. Click \"Add Employee\" to start.",
+    "slNo": "S.L No",
+    "employee": "Employee",
+    "status": "Status",
+    "otMnt": "OT Minutes",
+    "action": "Action",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saving": "Saving...",
+    "table": {
+      "date": "Date",
+      "narration": "Narration",
+      "branch": "Branch",
+      "status": "Status",
+      "createdUser": "Created User",
+      "createdDate": "Created Date"
+    },
+    "modal": {
+      "add": "Add Staff Attendance",
+      "edit": "Edit Staff Attendance",
+      "view": "View Staff Attendance"
+    },
+    "toast": {
+      "added": "Staff Attendance added successfully",
+      "updated": "Staff Attendance updated successfully",
+      "deleted": "Staff Attendance deleted successfully",
+      "error": "Operation failed",
+      "fetchError": "Failed to fetch data",
+      "notFound": "Attendance record not found"
+    },
+    "validation": {
+      "dateRequired": "Date is required",
+      "detailsRequired": "At least one employee attendance is required",
+      "employeeRequired": "Employee is required"
+    },
+    "confirm": {
+      "delete": "Delete this Staff Attendance record?"
+    },
+    "empty": "No attendance records found"
+  }
+}
